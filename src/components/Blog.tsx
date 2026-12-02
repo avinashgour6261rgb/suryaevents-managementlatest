@@ -32,6 +32,349 @@ export interface BlogPost {
 
 export const BLOG_POSTS: BlogPost[] = [
   {
+    id: "how-can-you-plan-a-comfortable-wedding-reception-seating-arrangement",
+    title: "How Can You Plan a Comfortable Wedding Reception Seating Arrangement?",
+    excerpt: "Discover practical wedding reception seating ideas, guest grouping tips, venue layout examples and planning steps for a comfortable and well-organized celebration.",
+    fullContent: (
+      <article className="space-y-4">
+        <p>A wedding reception brings together relatives, friends, colleagues and guests from different stages of a couple's life. While the stage, lighting and decorations create the visual atmosphere, the seating arrangement influences how comfortably guests experience the celebration.</p>
+        <p>Imagine a reception where guests cannot find suitable seats, elderly relatives have to walk through crowded areas, or people seated behind pillars cannot see the stage properly. Even a beautifully decorated venue can feel uncomfortable when these practical details are overlooked.</p>
+        <p>A well-planned seating layout helps guests find suitable places, enjoy conversations and watch important moments without unnecessary movement or confusion. It also allows the catering and event teams to manage their responsibilities more efficiently.</p>
+        <p>For families organizing a large celebration, working with an experienced <a href="/blog/how-can-the-right-wedding-planner-in-bangalore-make-your-celebration-easier" className="text-[#D4AF37] no-underline hover:text-white transition-colors">wedding planner in Bangalore</a> can help consider guest requirements, venue capacity and the overall reception programme before finalizing the seating layout.</p>
+
+        <h2 className="text-2xl font-serif text-[#D4AF37] mt-8 mb-4">Why Is Reception Seating Arrangement Important?</h2>
+        <p>Seating is not simply about placing chairs and tables inside a venue. It involves understanding how guests will enter, move around and participate in the celebration.</p>
+        <p>A thoughtful arrangement can help:</p>
+        <ul className="list-disc pl-5 space-y-1 text-[#F5F5F0]/80">
+          <li>Keep entrances and walking pathways clear.</li>
+          <li>Provide comfortable seating for elderly relatives.</li>
+          <li>Give families suitable spaces to sit together.</li>
+          <li>Maintain clear views of the reception stage.</li>
+          <li>Reduce crowding near dining and photography areas.</li>
+          <li>Help staff guide guests to their seats.</li>
+          <li>Make it easier for photographers and event teams to move around.</li>
+        </ul>
+        <p>For example, if the dining area is located behind the main seating section, the layout should provide a clear route between both areas. Otherwise, guests moving for dinner may disturb people watching the reception programme. Learn more about organizing guest circulation across halls in our guide on <a href="/blog/beyond-the-wedding-stage-making-every-space-count-at-a-south-indian-wedding" className="text-[#D4AF37] no-underline hover:text-white transition-colors">making every space count at a South Indian wedding</a>.</p>
+
+        <h2 className="text-2xl font-serif text-[#D4AF37] mt-8 mb-4">What Should You Consider Before Planning the Seating Layout?</h2>
+        <p>Before preparing a seating plan, collect the basic information about the venue and expected guests.</p>
+
+        <h3 className="text-xl font-serif text-[#F5F5F0] mt-6 mb-3">1. Confirm the Guest Count</h3>
+        <p>Start with the latest guest list and divide it into approximate groups, such as:</p>
+        <ul className="list-disc pl-5 space-y-1 text-[#F5F5F0]/80">
+          <li>Bride's family</li>
+          <li>Groom's family</li>
+          <li>Close relatives</li>
+          <li>Friends and colleagues</li>
+          <li>Outstation guests</li>
+          <li>Elderly guests and families with children</li>
+        </ul>
+        <p>The number of confirmed guests helps determine how many tables or seating rows are required. For example, if a family expects around 300 guests, the seating plan should not be prepared using only the total number. It is useful to understand how many guests are likely to arrive together, which groups may prefer sitting together and whether any special seating requirements exist. Estimating attendance accurately also supports food service planning—read our guide on <a href="/blog/how-can-wedding-catering-be-coordinated-with-the-complete-event-setup" className="text-[#D4AF37] no-underline hover:text-white transition-colors">how wedding catering can be coordinated with the complete event setup</a>.</p>
+        <p>Keep some flexibility for changes in attendance. A small reserve of seats can help manage unexpected guests without disturbing the complete arrangement.</p>
+
+        <h3 className="text-xl font-serif text-[#F5F5F0] mt-6 mb-3">2. Understand the Venue Layout</h3>
+        <p>The venue should be reviewed before deciding where tables and chairs will be placed. Check the following details:</p>
+        <div className="overflow-x-auto my-6">
+          <table className="w-full text-left border-collapse border border-[#D4AF37]/25 text-sm">
+            <thead>
+              <tr className="bg-[#D4AF37]/15 text-[#D4AF37]">
+                <th className="p-3 border border-[#D4AF37]/25 font-semibold">Venue Area</th>
+                <th className="p-3 border border-[#D4AF37]/25 font-semibold">What Should Be Checked?</th>
+                <th className="p-3 border border-[#D4AF37]/25 font-semibold">Why Does It Matter?</th>
+              </tr>
+            </thead>
+            <tbody className="text-[#F5F5F0]/85">
+              <tr>
+                <td className="p-3 border border-[#D4AF37]/20 font-medium text-white">Main entrance</td>
+                <td className="p-3 border border-[#D4AF37]/20">Entry and exit positions</td>
+                <td className="p-3 border border-[#D4AF37]/20">Prevents crowding</td>
+              </tr>
+              <tr className="bg-white/[0.02]">
+                <td className="p-3 border border-[#D4AF37]/20 font-medium text-white">Stage</td>
+                <td className="p-3 border border-[#D4AF37]/20">Width, height and distance from seating</td>
+                <td className="p-3 border border-[#D4AF37]/20">Supports clear visibility</td>
+              </tr>
+              <tr>
+                <td className="p-3 border border-[#D4AF37]/20 font-medium text-white">Dining area</td>
+                <td className="p-3 border border-[#D4AF37]/20">Distance from guest seating</td>
+                <td className="p-3 border border-[#D4AF37]/20">Makes dining movement easier</td>
+              </tr>
+              <tr className="bg-white/[0.02]">
+                <td className="p-3 border border-[#D4AF37]/20 font-medium text-white">Pillars</td>
+                <td className="p-3 border border-[#D4AF37]/20">Position and size</td>
+                <td className="p-3 border border-[#D4AF37]/20">Helps avoid blocked views</td>
+              </tr>
+              <tr>
+                <td className="p-3 border border-[#D4AF37]/20 font-medium text-white">Photography area</td>
+                <td className="p-3 border border-[#D4AF37]/20">Space for cameras and equipment</td>
+                <td className="p-3 border border-[#D4AF37]/20">Prevents interference with guests</td>
+              </tr>
+              <tr className="bg-white/[0.02]">
+                <td className="p-3 border border-[#D4AF37]/20 font-medium text-white">Service pathways</td>
+                <td className="p-3 border border-[#D4AF37]/20">Routes for catering and staff</td>
+                <td className="p-3 border border-[#D4AF37]/20">Supports smooth operations</td>
+              </tr>
+              <tr>
+                <td className="p-3 border border-[#D4AF37]/20 font-medium text-white">Emergency exits</td>
+                <td className="p-3 border border-[#D4AF37]/20">Accessibility and clearance</td>
+                <td className="p-3 border border-[#D4AF37]/20">Keeps safety routes unobstructed</td>
+              </tr>
+            </tbody>
+          </table>
+        </div>
+        <p>A layout that works in one hall may not be suitable for another. Reviewing the floor plan during a <a href="/blog/why-a-wedding-venue-walkthrough-matters-before-decoration-and-event-setup" className="text-[#D4AF37] no-underline hover:text-white transition-colors">wedding venue walkthrough before decoration and event setup</a> helps verify every measurement before finalizing the arrangement.</p>
+
+        <h3 className="text-xl font-serif text-[#F5F5F0] mt-6 mb-3">3. Decide Between Table Seating and Row Seating</h3>
+        <p>The choice depends on the reception format, available space and family preferences.</p>
+        <div className="overflow-x-auto my-6">
+          <table className="w-full text-left border-collapse border border-[#D4AF37]/25 text-sm">
+            <thead>
+              <tr className="bg-[#D4AF37]/15 text-[#D4AF37]">
+                <th className="p-3 border border-[#D4AF37]/25 font-semibold">Seating Style</th>
+                <th className="p-3 border border-[#D4AF37]/25 font-semibold">Suitable For</th>
+                <th className="p-3 border border-[#D4AF37]/25 font-semibold">Advantages</th>
+                <th className="p-3 border border-[#D4AF37]/25 font-semibold">Planning Consideration</th>
+              </tr>
+            </thead>
+            <tbody className="text-[#F5F5F0]/85">
+              <tr>
+                <td className="p-3 border border-[#D4AF37]/20 font-medium text-white">Round tables</td>
+                <td className="p-3 border border-[#D4AF37]/20">Formal receptions and family gatherings</td>
+                <td className="p-3 border border-[#D4AF37]/20">Encourages group conversations</td>
+                <td className="p-3 border border-[#D4AF37]/20">Requires enough space between tables</td>
+              </tr>
+              <tr className="bg-white/[0.02]">
+                <td className="p-3 border border-[#D4AF37]/20 font-medium text-white">Long tables</td>
+                <td className="p-3 border border-[#D4AF37]/20">Shared dining arrangements</td>
+                <td className="p-3 border border-[#D4AF37]/20">Creates a connected seating experience</td>
+                <td className="p-3 border border-[#D4AF37]/20">Plan serving access carefully</td>
+              </tr>
+              <tr>
+                <td className="p-3 border border-[#D4AF37]/20 font-medium text-white">Theatre-style rows</td>
+                <td className="p-3 border border-[#D4AF37]/20">Stage-focused programmes</td>
+                <td className="p-3 border border-[#D4AF37]/20">Gives more guests a direct stage view</td>
+                <td className="p-3 border border-[#D4AF37]/20">Keep clear walking aisles</td>
+              </tr>
+              <tr className="bg-white/[0.02]">
+                <td className="p-3 border border-[#D4AF37]/20 font-medium text-white">Mixed seating</td>
+                <td className="p-3 border border-[#D4AF37]/20">Receptions with different guest groups</td>
+                <td className="p-3 border border-[#D4AF37]/20">Offers flexibility</td>
+                <td className="p-3 border border-[#D4AF37]/20">Requires clear section planning</td>
+              </tr>
+            </tbody>
+          </table>
+        </div>
+        <p>For example, a reception with speeches and performances may benefit from row seating, while a celebration focused on family dining and interaction may work better with tables. The seating style should support the event rather than make the venue look crowded.</p>
+
+        <h2 className="text-2xl font-serif text-[#D4AF37] mt-8 mb-4">How Should You Arrange Seating for Different Guest Groups?</h2>
+        <p>Not every guest has the same seating requirements. Organizing the venue into suitable sections can make the experience more comfortable.</p>
+
+        <h3 className="text-xl font-serif text-[#F5F5F0] mt-6 mb-2">1. Family Seating</h3>
+        <p>Keep close family members together where possible. This makes it easier for them to participate in important moments, coordinate family photographs and interact with one another. If the couple's immediate family members are expected to join them on stage frequently, consider placing their seats where they can move easily without crossing crowded sections.</p>
+
+        <h3 className="text-xl font-serif text-[#F5F5F0] mt-6 mb-2">2. Elderly Guests</h3>
+        <p>Consider seating closer to convenient entrances or accessible pathways. Avoid placing elderly guests in areas where they need to walk through crowded spaces frequently. Where possible, arrange:</p>
+        <ul className="list-disc pl-5 space-y-1 text-[#F5F5F0]/80">
+          <li>Comfortable chairs with suitable back support</li>
+          <li>Convenient access to the dining area</li>
+          <li>Clear pathways without loose cables or obstacles</li>
+          <li>Seating away from excessively loud speakers</li>
+          <li>Assistance from designated event staff</li>
+        </ul>
+
+        <h3 className="text-xl font-serif text-[#F5F5F0] mt-6 mb-2">3. Guests With Children</h3>
+        <p>Families with young children may appreciate seating with convenient access to exits and less crowded pathways. Consider keeping enough space for parents to move with children without disturbing the main programme.</p>
+
+        <h3 className="text-xl font-serif text-[#F5F5F0] mt-6 mb-2">4. Friends and Colleagues</h3>
+        <p>These groups can be accommodated in suitable sections depending on the reception format. Keep enough room for guests to interact without obstructing the main event areas.</p>
+
+        <h3 className="text-xl font-serif text-[#F5F5F0] mt-6 mb-2">5. Outstation Guests</h3>
+        <p>Guests who are unfamiliar with the venue may benefit from clear seating guidance. If a welcome desk is arranged, its team can help them locate the correct section. For broader hospitality planning, explore our guide on <a href="/blog/welcoming-outstation-guests-to-a-south-indian-wedding-a-guide-to-thoughtful-hospitality" className="text-[#D4AF37] no-underline hover:text-white transition-colors">welcoming outstation guests to a South Indian wedding</a>.</p>
+
+        <h2 className="text-2xl font-serif text-[#D4AF37] mt-8 mb-4">What Could a Sample Wedding Reception Seating Layout Look Like?</h2>
+        <p>A sample layout can help families understand how different guest groups may be distributed. The actual arrangement should always depend on the venue floor plan.</p>
+        <div className="overflow-x-auto my-6">
+          <table className="w-full text-left border-collapse border border-[#D4AF37]/25 text-sm">
+            <thead>
+              <tr className="bg-[#D4AF37]/15 text-[#D4AF37]">
+                <th className="p-3 border border-[#D4AF37]/25 font-semibold">Section</th>
+                <th className="p-3 border border-[#D4AF37]/25 font-semibold">Suggested Placement</th>
+                <th className="p-3 border border-[#D4AF37]/25 font-semibold">Main Purpose</th>
+              </tr>
+            </thead>
+            <tbody className="text-[#F5F5F0]/85">
+              <tr>
+                <td className="p-3 border border-[#D4AF37]/20 font-medium text-white">Immediate family</td>
+                <td className="p-3 border border-[#D4AF37]/20">Front or convenient stage-side section</td>
+                <td className="p-3 border border-[#D4AF37]/20">Easy access for family activities</td>
+              </tr>
+              <tr className="bg-white/[0.02]">
+                <td className="p-3 border border-[#D4AF37]/20 font-medium text-white">Elderly relatives</td>
+                <td className="p-3 border border-[#D4AF37]/20">Accessible section near a suitable entrance</td>
+                <td className="p-3 border border-[#D4AF37]/20">Comfortable movement</td>
+              </tr>
+              <tr>
+                <td className="p-3 border border-[#D4AF37]/20 font-medium text-white">Close relatives</td>
+                <td className="p-3 border border-[#D4AF37]/20">Middle seating area</td>
+                <td className="p-3 border border-[#D4AF37]/20">Family interaction</td>
+              </tr>
+              <tr className="bg-white/[0.02]">
+                <td className="p-3 border border-[#D4AF37]/20 font-medium text-white">Friends and colleagues</td>
+                <td className="p-3 border border-[#D4AF37]/20">Separate or flexible seating section</td>
+                <td className="p-3 border border-[#D4AF37]/20">Comfortable group seating</td>
+              </tr>
+              <tr>
+                <td className="p-3 border border-[#D4AF37]/20 font-medium text-white">General guests</td>
+                <td className="p-3 border border-[#D4AF37]/20">Remaining seating sections</td>
+                <td className="p-3 border border-[#D4AF37]/20">Efficient use of available space</td>
+              </tr>
+              <tr className="bg-white/[0.02]">
+                <td className="p-3 border border-[#D4AF37]/20 font-medium text-white">Photography team</td>
+                <td className="p-3 border border-[#D4AF37]/20">Designated side or rear area</td>
+                <td className="p-3 border border-[#D4AF37]/20">Clear photography access</td>
+              </tr>
+            </tbody>
+          </table>
+        </div>
+        <p>This is only an illustrative arrangement, not a fixed seating rule. Some families may prefer different placements based on traditions, relationships and event requirements.</p>
+
+        <h2 className="text-2xl font-serif text-[#D4AF37] mt-8 mb-4">How Can You Ensure Guests Have a Clear View of the Stage?</h2>
+        <p>The reception stage is often the main visual focus of the event. Guests should be able to watch the couple's entry, speeches, performances and other planned moments comfortably.</p>
+        <p>Consider the following:</p>
+        <ul className="list-disc pl-5 space-y-1 text-[#F5F5F0]/80">
+          <li>Avoid placing tall decorative elements directly in front of seating sections.</li>
+          <li>Check whether venue pillars obstruct important views.</li>
+          <li>Keep sufficient distance between the stage and the first seating row.</li>
+          <li>Consider the height and arrangement of stage structures.</li>
+          <li>Leave suitable pathways for photography and event staff.</li>
+          <li>Check visibility from the back rows, not only from the front.</li>
+        </ul>
+        <p>A useful method is to stand at different positions inside the venue and check whether the stage can be seen properly. For deeper insights on balancing stage elevation and lighting with sightlines, read our feature on <a href="/blog/how-stage-architecture-and-lighting-shape-a-grand-south-indian-wedding-reception" className="text-[#D4AF37] no-underline hover:text-white transition-colors">how stage architecture and lighting shape a grand South Indian wedding reception</a>.</p>
+
+        <h2 className="text-2xl font-serif text-[#D4AF37] mt-8 mb-4">How Does Seating Affect Dining and Guest Movement?</h2>
+        <p>In many receptions, guests move between the seating area, stage and dining section. Poorly planned pathways can create congestion, especially during busy periods.</p>
+        <p>The seating arrangement should account for:</p>
+        <ul className="list-disc pl-5 space-y-1 text-[#F5F5F0]/80">
+          <li>Easy access to dining areas</li>
+          <li>Clear walking routes</li>
+          <li>Space for catering staff</li>
+          <li>Movement for guests with mobility requirements</li>
+          <li>Access to washrooms and other venue facilities</li>
+        </ul>
+        <p>For example, if guests need to cross the main photography area to reach dinner, the movement can interrupt photographs and create unnecessary congestion. Keep candid photography zones uncluttered using tips from our guide on <a href="/blog/wedding-photography-trends-creating-beautiful-moments-beyond-the-main-stage" className="text-[#D4AF37] no-underline hover:text-white transition-colors">wedding photography trends beyond the main stage</a>. If dining takes place in a separate hall or features <a href="/blog/south-indian-wedding-feast-planning-the-art-of-traditional-banana-leaf-dining" className="text-[#D4AF37] no-underline hover:text-white transition-colors">traditional banana leaf dining</a>, provide clear directions and coordinate the movement of guests with the event schedule.</p>
+
+        <h2 className="text-2xl font-serif text-[#D4AF37] mt-8 mb-4">How Can Seating Be Coordinated With Reception Decor?</h2>
+        <p>Seating should complement the overall appearance of the reception venue. The arrangement of chairs and tables, stage design, lighting and decorative elements should be considered together.</p>
+        <p>Some useful points include:</p>
+        <ul className="list-disc pl-5 space-y-1 text-[#F5F5F0]/80">
+          <li>Select chair and table styles that match the overall theme.</li>
+          <li>Avoid placing large decorative structures where they obstruct guest views.</li>
+          <li>Maintain enough space around floral arrangements.</li>
+          <li>Keep lighting suitable for both the stage and seating areas.</li>
+          <li>Ensure decorative elements do not block walking pathways.</li>
+        </ul>
+        <p>A visually attractive arrangement should also remain comfortable and functional throughout the event. Discover how floral accents and drapery tie into your layout in our <a href="/blog/wedding-decor-ideas-to-transform-your-venue-into-a-dream-celebration" className="text-[#D4AF37] no-underline hover:text-white transition-colors">wedding décor ideas to transform your venue</a> and learn <a href="/blog/how-can-wedding-decoration-be-completed-before-guests-arrive" className="text-[#D4AF37] no-underline hover:text-white transition-colors">how wedding decoration can be completed before guests arrive</a>.</p>
+
+        <h2 className="text-2xl font-serif text-[#D4AF37] mt-8 mb-4">How Can an Event Team Manage Reception Seating on the Wedding Day?</h2>
+        <p>A seating plan becomes useful only when the venue team knows how to implement it. A dedicated <a href="/blog/how-can-the-right-wedding-planner-in-bangalore-make-your-celebration-easier" className="text-[#D4AF37] no-underline hover:text-white transition-colors">wedding planner in Bangalore</a> can coordinate with the venue and event staff to review the floor layout, guest requirements and programme schedule before the reception.</p>
+        <p>The team can also:</p>
+        <ul className="list-disc pl-5 space-y-1 text-[#F5F5F0]/80">
+          <li>Confirm table and chair placement.</li>
+          <li>Check stage visibility from different sections.</li>
+          <li>Guide guests when they arrive.</li>
+          <li>Coordinate changes in seating requirements.</li>
+          <li>Keep service pathways clear.</li>
+          <li>Communicate with the catering and photography teams.</li>
+          <li>Check the arrangement before guests enter the venue.</li>
+        </ul>
+        <p>The responsibilities should be assigned before the event so that family members are not required to manage every seating-related question. Read more about on-ground execution in our guide on <a href="/blog/behind-a-smooth-wedding-reception-coordinating-stage-moments-lighting-and-event-teams" className="text-[#D4AF37] no-underline hover:text-white transition-colors">coordinating stage moments, lighting and event teams behind a smooth wedding reception</a>.</p>
+
+        <h2 className="text-2xl font-serif text-[#D4AF37] mt-8 mb-4">What Are the Common Seating Arrangement Mistakes to Avoid?</h2>
+        <p>Even a spacious venue can feel uncomfortable when the seating plan is not prepared properly.</p>
+        <ul className="list-disc pl-5 space-y-2 text-[#F5F5F0]/80">
+          <li><strong className="text-white">Placing too many chairs in one section:</strong> Overcrowding reduces comfort and makes movement difficult. Match the seating capacity to the actual usable space.</li>
+          <li><strong className="text-white">Ignoring stage visibility:</strong> Guests seated behind pillars or tall structures may struggle to see the programme. Review sightlines before finalizing the layout.</li>
+          <li><strong className="text-white">Keeping elderly guests far from convenient access:</strong> Consider walking distance and accessibility when assigning their seats.</li>
+          <li><strong className="text-white">Blocking important pathways:</strong> Do not allow tables, chairs or decorative elements to obstruct entrances, exits or service routes.</li>
+          <li><strong className="text-white">Not coordinating with the catering team:</strong> The dining team needs enough space to serve guests without disturbing the seating arrangement.</li>
+          <li><strong className="text-white">Not updating the seating plan:</strong> Last-minute guest count changes should be communicated to the people managing the venue.</li>
+          <li><strong className="text-white">Not checking the layout before guest arrival:</strong> The actual placement may differ from the planned layout. A final walkthrough helps identify missing chairs, blocked pathways and incorrect table positions.</li>
+        </ul>
+
+        <h2 className="text-2xl font-serif text-[#D4AF37] mt-8 mb-4">Wedding Reception Seating Checklist</h2>
+        <p>Use this checklist before confirming the final arrangement:</p>
+        <ul className="list-disc pl-5 space-y-1 text-[#F5F5F0]/80">
+          <li>Confirm the expected guest count.</li>
+          <li>Review the venue floor plan.</li>
+          <li>Select a suitable seating style.</li>
+          <li>Group guests according to family and event requirements.</li>
+          <li>Identify suitable seating for elderly guests.</li>
+          <li>Check stage visibility from different sections.</li>
+          <li>Keep entrances and exits clear.</li>
+          <li>Coordinate seating with dining arrangements.</li>
+          <li>Confirm the placement of tables and chairs.</li>
+          <li>Share the final layout with the event team.</li>
+          <li>Review the complete setup before guests arrive.</li>
+        </ul>
+
+        <h2 className="text-2xl font-serif text-[#D4AF37] mt-8 mb-4">Frequently Asked Questions About Wedding Reception Seating</h2>
+        <div className="space-y-4">
+          <div>
+            <h3 className="text-lg font-serif text-white">1. When should a wedding reception seating plan be prepared?</h3>
+            <p className="text-[#F5F5F0]/80">It is helpful to begin planning once the venue and approximate guest count are confirmed. The final arrangement can be updated closer to the wedding date.</p>
+          </div>
+          <div>
+            <h3 className="text-lg font-serif text-white">2. Which seating arrangement is best for a wedding reception?</h3>
+            <p className="text-[#F5F5F0]/80">Round tables, long tables and theatre-style seating can all work. The right choice depends on the venue, guest count and reception programme.</p>
+          </div>
+          <div>
+            <h3 className="text-lg font-serif text-white">3. How should elderly guests be seated at a reception?</h3>
+            <p className="text-[#F5F5F0]/80">Consider convenient access, comfortable seating and shorter walking distances. Keep their seating away from congested pathways where possible.</p>
+          </div>
+          <div>
+            <h3 className="text-lg font-serif text-white">4. How can guests be guided to their seats?</h3>
+            <p className="text-[#F5F5F0]/80">Use clear section signage, a seating list or assigned hospitality staff. The guidance method should suit the size and format of the reception.</p>
+          </div>
+          <div>
+            <h3 className="text-lg font-serif text-white">5. Should family members sit near the wedding stage?</h3>
+            <p className="text-[#F5F5F0]/80">Close family members may benefit from seating near the stage, particularly when they are involved in photographs or important reception activities. The final placement should also consider visibility and movement.</p>
+          </div>
+          <div>
+            <h3 className="text-lg font-serif text-white">6. How much space should be left between reception tables?</h3>
+            <p className="text-[#F5F5F0]/80">There is no single measurement suitable for every venue. The spacing should allow guests to sit comfortably and staff to move safely. Confirm the layout with the venue team.</p>
+          </div>
+          <div>
+            <h3 className="text-lg font-serif text-white">7. How can you avoid crowding near the dining area?</h3>
+            <p className="text-[#F5F5F0]/80">Keep dining entrances accessible, provide clear directions and coordinate guest movement with the event schedule.</p>
+          </div>
+          <div>
+            <h3 className="text-lg font-serif text-white">8. Can the seating layout be changed on the wedding day?</h3>
+            <p className="text-[#F5F5F0]/80">Small adjustments may be possible, but major changes can affect stage visibility, pathways and catering access. Finalize the layout in advance wherever possible.</p>
+          </div>
+          <div>
+            <h3 className="text-lg font-serif text-white">9. Should a reception have reserved seating?</h3>
+            <p className="text-[#F5F5F0]/80">Reserved seating can be useful for close family members, elderly guests or people with specific requirements. It may not be necessary for every guest.</p>
+          </div>
+          <div>
+            <h3 className="text-lg font-serif text-white">10. Why should seating be coordinated with the overall reception decor?</h3>
+            <p className="text-[#F5F5F0]/80">The seating layout affects the appearance and usability of the venue. Coordinating it with stage structures, lighting and decorative elements helps create a balanced event space.</p>
+          </div>
+        </div>
+
+        <h2 className="text-2xl font-serif text-[#D4AF37] mt-8 mb-4">Conclusion</h2>
+        <p>A comfortable reception is created through many small planning decisions. Guest grouping, stage visibility, accessible pathways and coordination with dining arrangements all contribute to a better experience.</p>
+        <p>Working with an experienced <a href="/blog/end-to-end-wedding-management-in-bengaluru-stress-free-family-celebrations" className="text-[#D4AF37] no-underline hover:text-white transition-colors">wedding planner in Bangalore</a> can help families consider these details before the wedding day and coordinate the seating arrangement with the rest of the event.</p>
+        <p>At <a href="/" className="text-[#D4AF37] no-underline hover:text-white transition-colors">Surya Event Management</a>, venue coordination, decor and other wedding arrangements are considered as part of the wider celebration plan. Explore our <a href="/#services" className="text-[#D4AF37] no-underline hover:text-white transition-colors">event services</a>, view the <a href="/#gallery" className="text-[#D4AF37] no-underline hover:text-white transition-colors">gallery</a>, read <a href="/blog/why-choose-surya-event-for-your-dream-wedding" className="text-[#D4AF37] no-underline hover:text-white transition-colors">why families choose Surya Event</a>, or reach out via our <a href="/#contact" className="text-[#D4AF37] no-underline hover:text-white transition-colors">contact section</a> to discuss your wedding reception in Bengaluru.</p>
+      </article>
+    ),
+    category: "Behind The Scenes",
+    date: "December 2, 2026",
+    readTime: "8 min read",
+    author: "Surya Event Team",
+    image: "https://images.pexels.com/photos/37958085/pexels-photo-37958085.jpeg?auto=compress&cs=tinysrgb&w=1200",
+    likes: 44
+  },
+  {
     id: "how-can-the-right-wedding-planner-in-bangalore-make-your-celebration-easier",
     title: "How Can the Right Wedding Planner in Bangalore Make Your Celebration Easier?",
     excerpt: "Looking for a wedding planner in Bangalore? Discover how professional wedding event management, venue coordination and decoration can make your wedding celebration easier.",
@@ -398,7 +741,7 @@ export const BLOG_POSTS: BlogPost[] = [
         <h2 className="text-2xl font-serif text-[#D4AF37] mt-8 mb-4">5. Prepare for Guest Movement</h2>
         <p>The stage should remain accessible without creating unnecessary congestion. Guests need enough room to approach the couple, take photographs and return to their seats.</p>
         <p>If the reception includes a glass runway or mirror-finish aisle, its position should be considered alongside the stage entrance and guest seating. Decorative elements should enhance the venue without making the movement of guests difficult. Check our strategies for <a href="/blog/beyond-the-wedding-stage-making-every-space-count-at-a-south-indian-wedding" className="text-[#D4AF37] no-underline hover:text-white transition-colors">making every space count at a South Indian wedding</a> and providing <a href="/blog/welcoming-outstation-guests-to-a-south-indian-wedding-a-guide-to-thoughtful-hospitality" className="text-[#D4AF37] no-underline hover:text-white transition-colors">thoughtful hospitality for outstation wedding guests</a>.</p>
-        <p>A quick review of the layout before the reception starts can help identify potential bottlenecks.</p>
+        <p>A quick review of the layout before the reception starts can help identify potential bottlenecks. For a detailed breakdown of table styles, guest grouping, and sightline checks, explore our guide on <a href="/blog/how-can-you-plan-a-comfortable-wedding-reception-seating-arrangement" className="text-[#D4AF37] no-underline hover:text-white transition-colors">how to plan a comfortable wedding reception seating arrangement</a>.</p>
 
         <h2 className="text-2xl font-serif text-[#D4AF37] mt-8 mb-4">6. Keep Communication Between Teams Simple</h2>
         <p>Decoration, lighting, photography and other event arrangements are connected. A change in the stage setup may affect lighting placement, while a change in the event sequence may affect photography.</p>
