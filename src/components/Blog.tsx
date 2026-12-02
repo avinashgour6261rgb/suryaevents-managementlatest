@@ -32,6 +32,461 @@ export interface BlogPost {
 
 export const BLOG_POSTS: BlogPost[] = [
   {
+    id: "what-should-families-discuss-before-finalizing-their-wedding-decor-design",
+    title: "What Should Families Discuss Before Finalizing Their Wedding Decor Design?",
+    excerpt: "Learn what to discuss before finalizing wedding decor, including themes, flowers, stage design, lighting, venue space and setup requirements.",
+    fullContent: (
+      <article className="space-y-4">
+        <p>Wedding decor is one of the most visible parts of a celebration. From the entrance and ceremony area to the reception stage, every decorative element contributes to the atmosphere of the event.</p>
+        <p>However, creating a beautiful setup requires more than selecting attractive reference pictures. Families need to discuss their preferences, venue limitations, function requirements and practical arrangements before the design is finalized.</p>
+        <p>For example, a floral stage that looks beautiful in a reference photograph may not suit a smaller venue. Similarly, a lighting arrangement planned without considering the stage structure may not produce the expected result.</p>
+        <p>A clear discussion with experienced <strong className="text-white">Wedding decorators in Bangalore</strong>—alongside your <a href="/blog/how-can-the-right-wedding-planner-in-bangalore-make-your-celebration-easier" className="text-[#D4AF37] no-underline hover:text-white transition-colors">wedding planner in Bangalore</a>—can help turn initial ideas into a realistic decor plan that suits the celebration.</p>
+
+        <h2 className="text-2xl font-serif text-[#D4AF37] mt-8 mb-4">Why Should Wedding Decor Be Planned Before the Event?</h2>
+        <p>Decor planning involves several connected decisions. The stage design may influence the lighting arrangement, while the floral selection may depend on the venue's layout and setup schedule.</p>
+        <p>Planning in advance helps families:</p>
+        <ul className="list-disc pl-5 space-y-1 text-[#F5F5F0]/80">
+          <li>Develop a consistent visual theme.</li>
+          <li>Choose decorations suitable for each function.</li>
+          <li>Understand the space available at the venue.</li>
+          <li>Coordinate floral, lighting and structural elements.</li>
+          <li>Avoid unnecessary last-minute design changes.</li>
+          <li>Communicate expectations clearly to the execution team.</li>
+          <li>Prepare a realistic installation schedule.</li>
+        </ul>
+        <p>The goal is not to add decoration everywhere. It is to create a balanced environment that reflects the family's preferences and supports the event. Explore our <a href="/blog/wedding-decor-ideas-to-transform-your-venue-into-a-dream-celebration" className="text-[#D4AF37] no-underline hover:text-white transition-colors">wedding décor ideas to transform your venue into a dream celebration</a> for visual inspiration.</p>
+
+        <h2 className="text-2xl font-serif text-[#D4AF37] mt-8 mb-4">What Should You Discuss First When Choosing a Wedding Decor Theme?</h2>
+        <p>Before selecting individual decorative elements, decide the overall direction of the design.</p>
+
+        <h3 className="text-xl font-serif text-[#F5F5F0] mt-6 mb-3">1. Understand the Type of Celebration</h3>
+        <p>A traditional Muhurtha ceremony may require a different visual approach from a contemporary evening reception. For example:</p>
+        <div className="overflow-x-auto my-6">
+          <table className="w-full text-left border-collapse border border-[#D4AF37]/25 text-sm">
+            <thead>
+              <tr className="bg-[#D4AF37]/15 text-[#D4AF37]">
+                <th className="p-3 border border-[#D4AF37]/25 font-semibold">Wedding Function</th>
+                <th className="p-3 border border-[#D4AF37]/25 font-semibold">Possible Decor Direction</th>
+                <th className="p-3 border border-[#D4AF37]/25 font-semibold">Important Consideration</th>
+              </tr>
+            </thead>
+            <tbody className="text-[#F5F5F0]/85">
+              <tr>
+                <td className="p-3 border border-[#D4AF37]/20 font-medium text-white">Engagement</td>
+                <td className="p-3 border border-[#D4AF37]/20">Styled stage and floral details</td>
+                <td className="p-3 border border-[#D4AF37]/20">Space for ring exchange and photographs</td>
+              </tr>
+              <tr className="bg-white/[0.02]">
+                <td className="p-3 border border-[#D4AF37]/20 font-medium text-white">Mehendi</td>
+                <td className="p-3 border border-[#D4AF37]/20">Colourful floral arrangements and relaxed seating</td>
+                <td className="p-3 border border-[#D4AF37]/20">Comfortable guest interaction</td>
+              </tr>
+              <tr>
+                <td className="p-3 border border-[#D4AF37]/20 font-medium text-white">Haldi</td>
+                <td className="p-3 border border-[#D4AF37]/20">Bright and cheerful floral styling</td>
+                <td className="p-3 border border-[#D4AF37]/20">Suitable space for the ceremony</td>
+              </tr>
+              <tr className="bg-white/[0.02]">
+                <td className="p-3 border border-[#D4AF37]/20 font-medium text-white">Sangeet</td>
+                <td className="p-3 border border-[#D4AF37]/20">Stage styling and coordinated lighting</td>
+                <td className="p-3 border border-[#D4AF37]/20">Space for performances</td>
+              </tr>
+              <tr>
+                <td className="p-3 border border-[#D4AF37]/20 font-medium text-white">Muhurtha</td>
+                <td className="p-3 border border-[#D4AF37]/20">Traditional flowers and ceremonial elements</td>
+                <td className="p-3 border border-[#D4AF37]/20">Clear space for rituals</td>
+              </tr>
+              <tr className="bg-white/[0.02]">
+                <td className="p-3 border border-[#D4AF37]/20 font-medium text-white">Reception</td>
+                <td className="p-3 border border-[#D4AF37]/20">Prominent stage structures and ambient lighting</td>
+                <td className="p-3 border border-[#D4AF37]/20">Guest visibility and photography</td>
+              </tr>
+            </tbody>
+          </table>
+        </div>
+        <p>These are possible approaches, not fixed rules. The final design should reflect the family's preferences and the nature of each function.</p>
+
+        <h3 className="text-xl font-serif text-[#F5F5F0] mt-6 mb-3">2. Collect Design References</h3>
+        <p>Families often have reference photographs from weddings, social media or previous celebrations. These references can help explain preferences, but they should not be copied without considering the actual venue.</p>
+        <p>Discuss what you like about each reference:</p>
+        <ul className="list-disc pl-5 space-y-1 text-[#F5F5F0]/80">
+          <li>Colour combination</li>
+          <li>Floral arrangement</li>
+          <li>Stage structure</li>
+          <li>Lighting style</li>
+          <li>Fabric and decorative materials</li>
+          <li>Overall layout</li>
+        </ul>
+        <p>It is also useful to identify what you do not like in a reference. This helps avoid misunderstandings and makes the design discussion more productive.</p>
+
+        <h3 className="text-xl font-serif text-[#F5F5F0] mt-6 mb-3">3. Decide Which Elements Matter Most</h3>
+        <p>Not every part of the venue needs the same level of decoration. Some families may want the main stage to be the visual highlight, while others may prefer a coordinated entrance, ceremony backdrop and dining environment. Prepare a priority list:</p>
+        <div className="overflow-x-auto my-6">
+          <table className="w-full text-left border-collapse border border-[#D4AF37]/25 text-sm">
+            <thead>
+              <tr className="bg-[#D4AF37]/15 text-[#D4AF37]">
+                <th className="p-3 border border-[#D4AF37]/25 font-semibold">Priority</th>
+                <th className="p-3 border border-[#D4AF37]/25 font-semibold">Area</th>
+                <th className="p-3 border border-[#D4AF37]/25 font-semibold">Example Requirement</th>
+              </tr>
+            </thead>
+            <tbody className="text-[#F5F5F0]/85">
+              <tr>
+                <td className="p-3 border border-[#D4AF37]/20 font-medium text-white">High</td>
+                <td className="p-3 border border-[#D4AF37]/20">Main stage</td>
+                <td className="p-3 border border-[#D4AF37]/20">Detailed floral or structural design</td>
+              </tr>
+              <tr className="bg-white/[0.02]">
+                <td className="p-3 border border-[#D4AF37]/20 font-medium text-white">High</td>
+                <td className="p-3 border border-[#D4AF37]/20">Ceremony area</td>
+                <td className="p-3 border border-[#D4AF37]/20">Traditional and functional setup</td>
+              </tr>
+              <tr>
+                <td className="p-3 border border-[#D4AF37]/20 font-medium text-white">Medium</td>
+                <td className="p-3 border border-[#D4AF37]/20">Entrance</td>
+                <td className="p-3 border border-[#D4AF37]/20">Welcome styling and floral details</td>
+              </tr>
+              <tr className="bg-white/[0.02]">
+                <td className="p-3 border border-[#D4AF37]/20 font-medium text-white">Medium</td>
+                <td className="p-3 border border-[#D4AF37]/20">Guest seating</td>
+                <td className="p-3 border border-[#D4AF37]/20">Coordinated decorative elements</td>
+              </tr>
+              <tr>
+                <td className="p-3 border border-[#D4AF37]/20 font-medium text-white">Optional</td>
+                <td className="p-3 border border-[#D4AF37]/20">Additional photo area</td>
+                <td className="p-3 border border-[#D4AF37]/20">A separate background for photographs</td>
+              </tr>
+            </tbody>
+          </table>
+        </div>
+        <p>This helps the team understand where the main attention should go and prevents unnecessary decoration from being added to every corner. For balanced space allocation, see our guide on <a href="/blog/beyond-the-wedding-stage-making-every-space-count-at-a-south-indian-wedding" className="text-[#D4AF37] no-underline hover:text-white transition-colors">making every space count at a South Indian wedding</a>.</p>
+
+        <h2 className="text-2xl font-serif text-[#D4AF37] mt-8 mb-4">How Should You Match Wedding Decor With the Venue?</h2>
+        <p>The venue should influence the decor design from the beginning. A large convention hall, hotel ballroom and outdoor venue have different structural and spatial requirements. Before approving the design, review:</p>
+        <div className="overflow-x-auto my-6">
+          <table className="w-full text-left border-collapse border border-[#D4AF37]/25 text-sm">
+            <thead>
+              <tr className="bg-[#D4AF37]/15 text-[#D4AF37]">
+                <th className="p-3 border border-[#D4AF37]/25 font-semibold">Venue Consideration</th>
+                <th className="p-3 border border-[#D4AF37]/25 font-semibold">What Should Be Checked?</th>
+                <th className="p-3 border border-[#D4AF37]/25 font-semibold">Why Is It Important?</th>
+              </tr>
+            </thead>
+            <tbody className="text-[#F5F5F0]/85">
+              <tr>
+                <td className="p-3 border border-[#D4AF37]/20 font-medium text-white">Ceiling height</td>
+                <td className="p-3 border border-[#D4AF37]/20">Whether planned structures can fit safely</td>
+                <td className="p-3 border border-[#D4AF37]/20">Prevents unsuitable installations</td>
+              </tr>
+              <tr className="bg-white/[0.02]">
+                <td className="p-3 border border-[#D4AF37]/20 font-medium text-white">Stage dimensions</td>
+                <td className="p-3 border border-[#D4AF37]/20">Available width, depth and height</td>
+                <td className="p-3 border border-[#D4AF37]/20">Helps finalize stage design</td>
+              </tr>
+              <tr>
+                <td className="p-3 border border-[#D4AF37]/20 font-medium text-white">Entrance area</td>
+                <td className="p-3 border border-[#D4AF37]/20">Space for welcome and floral arrangements</td>
+                <td className="p-3 border border-[#D4AF37]/20">Keeps guest entry accessible</td>
+              </tr>
+              <tr className="bg-white/[0.02]">
+                <td className="p-3 border border-[#D4AF37]/20 font-medium text-white">Existing interiors</td>
+                <td className="p-3 border border-[#D4AF37]/20">Colours and architectural features</td>
+                <td className="p-3 border border-[#D4AF37]/20">Helps coordinate the visual theme</td>
+              </tr>
+              <tr>
+                <td className="p-3 border border-[#D4AF37]/20 font-medium text-white">Electrical points</td>
+                <td className="p-3 border border-[#D4AF37]/20">Requirements for decorative lighting</td>
+                <td className="p-3 border border-[#D4AF37]/20">Supports proper lighting placement</td>
+              </tr>
+              <tr className="bg-white/[0.02]">
+                <td className="p-3 border border-[#D4AF37]/20 font-medium text-white">Guest movement</td>
+                <td className="p-3 border border-[#D4AF37]/20">Clear pathways around the setup</td>
+                <td className="p-3 border border-[#D4AF37]/20">Avoids congestion</td>
+              </tr>
+              <tr>
+                <td className="p-3 border border-[#D4AF37]/20 font-medium text-white">Setup access</td>
+                <td className="p-3 border border-[#D4AF37]/20">Time and space available for installation</td>
+                <td className="p-3 border border-[#D4AF37]/20">Helps plan execution</td>
+              </tr>
+            </tbody>
+          </table>
+        </div>
+        <p>A design that looks attractive in a photograph may need adjustments to work properly in the selected venue. Conducting a <a href="/blog/why-a-wedding-venue-walkthrough-matters-before-decoration-and-event-setup" className="text-[#D4AF37] no-underline hover:text-white transition-colors">wedding venue walkthrough before decoration and event setup</a> ensures every structural measurement is verified. If you are still evaluating halls, review our guide on <a href="/blog/how-to-choose-the-perfect-wedding-venue-for-your-big-day" className="text-[#D4AF37] no-underline hover:text-white transition-colors">how to choose the perfect wedding venue for your big day</a>.</p>
+
+        <h2 className="text-2xl font-serif text-[#D4AF37] mt-8 mb-4">How Can You Choose the Right Flowers and Decorative Materials?</h2>
+        <p>Flowers play an important role in traditional South Indian wedding decor. Jasmine and marigolds are familiar choices for traditional arrangements, while other flowers may be selected according to the family's preferences and design concept.</p>
+        <p>Before finalizing the floral plan, discuss:</p>
+        <ul className="list-disc pl-5 space-y-1 text-[#F5F5F0]/80">
+          <li>Which flowers are preferred?</li>
+          <li>Where will fresh flowers be used?</li>
+          <li>Which areas need larger floral arrangements?</li>
+          <li>Are alternative flowers required if a selection is unavailable?</li>
+          <li>How will the flowers be maintained during the event?</li>
+          <li>When should the floral installation be completed?</li>
+        </ul>
+        <p>Material selection also matters. Fabric, decorative structures, brass elements and other styling details should complement the venue and overall theme. Explore artisan floral ideas in our guides on <a href="/blog/fresh-floral-styling-for-muhurtha-sangeet-stages" className="text-[#D4AF37] no-underline hover:text-white transition-colors">fresh floral styling for Muhurtha and Sangeet stages</a> and <a href="/blog/traditional-south-indian-wedding-entrance-decoration-with-flowers-and-banana-saplings" className="text-[#D4AF37] no-underline hover:text-white transition-colors">traditional South Indian wedding entrance decoration with flowers and banana saplings</a>.</p>
+
+        <h2 className="text-2xl font-serif text-[#D4AF37] mt-8 mb-4">What Should You Discuss About Stage Design?</h2>
+        <p>The stage is often a central part of wedding photography and guest interaction. Its design should be attractive while providing enough practical space for the couple, family members and photographers.</p>
+        <p>Before approving a stage design, confirm:</p>
+        <ol className="list-decimal pl-5 space-y-1 text-[#F5F5F0]/80">
+          <li>Overall stage dimensions.</li>
+          <li>Background and structural design.</li>
+          <li>Floral placement.</li>
+          <li>Lighting positions.</li>
+          <li>Seating arrangements.</li>
+          <li>Access for the couple and family members.</li>
+          <li>Space required for photography.</li>
+          <li>Entry and exit routes from the stage.</li>
+        </ol>
+        <p>For larger receptions, families may consider custom structures, floral canopies, illuminated backgrounds or glass-style aisle elements depending on the venue and design requirements. Review our insights on <a href="/blog/top-south-indian-wedding-trends-muhurtha-stage-structures" className="text-[#D4AF37] no-underline hover:text-white transition-colors">top South Indian wedding trends for Muhurtha and stage structures</a> and <a href="/blog/how-stage-architecture-and-lighting-shape-a-grand-south-indian-wedding-reception" className="text-[#D4AF37] no-underline hover:text-white transition-colors">how stage architecture and lighting shape a grand wedding reception</a>.</p>
+        <p>A stage design should also be reviewed from the guest seating area so decorative elements do not obstruct the view of the couple—read our guide on <a href="/blog/how-can-you-plan-a-comfortable-wedding-reception-seating-arrangement" className="text-[#D4AF37] no-underline hover:text-white transition-colors">how to plan a comfortable wedding reception seating arrangement</a>.</p>
+
+        <h2 className="text-2xl font-serif text-[#D4AF37] mt-8 mb-4">How Should Lighting Be Included in the Decor Plan?</h2>
+        <p>Lighting should be discussed alongside the decorative design, not treated as a completely separate decision. Different parts of a wedding may need different lighting arrangements:</p>
+        <div className="overflow-x-auto my-6">
+          <table className="w-full text-left border-collapse border border-[#D4AF37]/25 text-sm">
+            <thead>
+              <tr className="bg-[#D4AF37]/15 text-[#D4AF37]">
+                <th className="p-3 border border-[#D4AF37]/25 font-semibold">Event Area</th>
+                <th className="p-3 border border-[#D4AF37]/25 font-semibold">Lighting Consideration</th>
+                <th className="p-3 border border-[#D4AF37]/25 font-semibold">Intended Purpose</th>
+              </tr>
+            </thead>
+            <tbody className="text-[#F5F5F0]/85">
+              <tr>
+                <td className="p-3 border border-[#D4AF37]/20 font-medium text-white">Ceremony area</td>
+                <td className="p-3 border border-[#D4AF37]/20">Suitable illumination for rituals</td>
+                <td className="p-3 border border-[#D4AF37]/20">Supports visibility during ceremonies</td>
+              </tr>
+              <tr className="bg-white/[0.02]">
+                <td className="p-3 border border-[#D4AF37]/20 font-medium text-white">Reception stage</td>
+                <td className="p-3 border border-[#D4AF37]/20">Balanced lighting for the main backdrop</td>
+                <td className="p-3 border border-[#D4AF37]/20">Highlights the stage</td>
+              </tr>
+              <tr>
+                <td className="p-3 border border-[#D4AF37]/20 font-medium text-white">Entrance</td>
+                <td className="p-3 border border-[#D4AF37]/20">Lighting that helps guests identify the entry</td>
+                <td className="p-3 border border-[#D4AF37]/20">Creates a welcoming arrival</td>
+              </tr>
+              <tr className="bg-white/[0.02]">
+                <td className="p-3 border border-[#D4AF37]/20 font-medium text-white">Floral installations</td>
+                <td className="p-3 border border-[#D4AF37]/20">Lighting that complements decorative details</td>
+                <td className="p-3 border border-[#D4AF37]/20">Shows floral textures and colours</td>
+              </tr>
+              <tr>
+                <td className="p-3 border border-[#D4AF37]/20 font-medium text-white">Guest seating</td>
+                <td className="p-3 border border-[#D4AF37]/20">Comfortable visibility without excessive brightness</td>
+                <td className="p-3 border border-[#D4AF37]/20">Supports guest comfort</td>
+              </tr>
+              <tr className="bg-white/[0.02]">
+                <td className="p-3 border border-[#D4AF37]/20 font-medium text-white">Photography areas</td>
+                <td className="p-3 border border-[#D4AF37]/20">Coordination with the photography team</td>
+                <td className="p-3 border border-[#D4AF37]/20">Helps capture important moments</td>
+              </tr>
+            </tbody>
+          </table>
+        </div>
+        <p>Discuss the placement, intensity and purpose of the lighting with the event team. The final arrangement should support both the appearance of the venue and the activities taking place.</p>
+
+        <h2 className="text-2xl font-serif text-[#D4AF37] mt-8 mb-4">How Can Families Plan Decor for Multiple Wedding Functions?</h2>
+        <p>When several functions are planned, each celebration may have a different purpose and atmosphere. Instead of repeating exactly the same setup everywhere, consider giving each function its own identity while maintaining some visual consistency:</p>
+        <ul className="list-disc pl-5 space-y-1 text-[#F5F5F0]/80">
+          <li><strong className="text-white">Engagement:</strong> A welcoming stage and ring presentation area.</li>
+          <li><strong className="text-white">Mehendi:</strong> Colourful decorative details and relaxed seating (see our guide on <a href="/blog/how-to-plan-a-beautiful-mehendi-function-with-traditional-south-indian-decor" className="text-[#D4AF37] no-underline hover:text-white transition-colors">how to plan a beautiful Mehendi function with traditional South Indian decor</a>).</li>
+          <li><strong className="text-white">Haldi:</strong> A bright floral environment suitable for the ceremony.</li>
+          <li><strong className="text-white">Sangeet:</strong> Performance-friendly stage styling and lighting.</li>
+          <li><strong className="text-white">Muhurtha:</strong> Traditional floral and ceremonial arrangements.</li>
+          <li><strong className="text-white">Reception:</strong> A coordinated stage, backdrop and ambient lighting design.</li>
+        </ul>
+        <p>Discuss which decorative elements can be reused and which require a separate setup. Explore ideas for styling distinct pre-wedding themes in our feature on <a href="/blog/one-wedding-different-celebrations-giving-engagement-mehendi-and-sangeet-their-own-identity" className="text-[#D4AF37] no-underline hover:text-white transition-colors">giving Engagement, Mehendi and Sangeet their own identity</a>.</p>
+
+        <h2 className="text-2xl font-serif text-[#D4AF37] mt-8 mb-4">How Should the Decor Setup Timeline Be Planned?</h2>
+        <p>A good design also needs a realistic execution schedule. The team should know when the venue will be available and how much time is required for each installation activity:</p>
+        <div className="overflow-x-auto my-6">
+          <table className="w-full text-left border-collapse border border-[#D4AF37]/25 text-sm">
+            <thead>
+              <tr className="bg-[#D4AF37]/15 text-[#D4AF37]">
+                <th className="p-3 border border-[#D4AF37]/25 font-semibold">Stage</th>
+                <th className="p-3 border border-[#D4AF37]/25 font-semibold">Activity</th>
+                <th className="p-3 border border-[#D4AF37]/25 font-semibold">What Needs Confirmation?</th>
+              </tr>
+            </thead>
+            <tbody className="text-[#F5F5F0]/85">
+              <tr>
+                <td className="p-3 border border-[#D4AF37]/20 font-medium text-white">Planning</td>
+                <td className="p-3 border border-[#D4AF37]/20">Finalize design concept</td>
+                <td className="p-3 border border-[#D4AF37]/20">Family approval and venue suitability</td>
+              </tr>
+              <tr className="bg-white/[0.02]">
+                <td className="p-3 border border-[#D4AF37]/20 font-medium text-white">Preparation</td>
+                <td className="p-3 border border-[#D4AF37]/20">Arrange materials and flowers</td>
+                <td className="p-3 border border-[#D4AF37]/20">Availability and quantities</td>
+              </tr>
+              <tr>
+                <td className="p-3 border border-[#D4AF37]/20 font-medium text-white">Installation</td>
+                <td className="p-3 border border-[#D4AF37]/20">Set up structures and backdrops</td>
+                <td className="p-3 border border-[#D4AF37]/20">Venue access and installation time</td>
+              </tr>
+              <tr className="bg-white/[0.02]">
+                <td className="p-3 border border-[#D4AF37]/20 font-medium text-white">Styling</td>
+                <td className="p-3 border border-[#D4AF37]/20">Add flowers and decorative details</td>
+                <td className="p-3 border border-[#D4AF37]/20">Final design consistency</td>
+              </tr>
+              <tr>
+                <td className="p-3 border border-[#D4AF37]/20 font-medium text-white">Lighting</td>
+                <td className="p-3 border border-[#D4AF37]/20">Install and test lighting</td>
+                <td className="p-3 border border-[#D4AF37]/20">Electrical access and stage visibility</td>
+              </tr>
+              <tr className="bg-white/[0.02]">
+                <td className="p-3 border border-[#D4AF37]/20 font-medium text-white">Final review</td>
+                <td className="p-3 border border-[#D4AF37]/20">Inspect completed setup</td>
+                <td className="p-3 border border-[#D4AF37]/20">Safety, appearance and event readiness</td>
+              </tr>
+            </tbody>
+          </table>
+        </div>
+        <p>The actual timing depends on the size of the venue, complexity of the structures and the event schedule. For a step-by-step installation breakdown, read our guide on <a href="/blog/how-can-wedding-decoration-be-completed-before-guests-arrive" className="text-[#D4AF37] no-underline hover:text-white transition-colors">how wedding decoration can be completed before guests arrive</a>.</p>
+
+        <h2 className="text-2xl font-serif text-[#D4AF37] mt-8 mb-4">What Questions Should You Ask Before Approving the Final Decor Design?</h2>
+        <p>Before confirming the design, families should have a clear understanding of what will be delivered:</p>
+        <div className="space-y-4 text-[#F5F5F0]/80">
+          <div>
+            <h3 className="text-lg font-serif text-white mb-1">About the Design</h3>
+            <ul className="list-disc pl-5 space-y-1">
+              <li>Does the design match the agreed theme?</li>
+              <li>Are the stage and entrance layouts finalized?</li>
+              <li>Which decorative elements are included?</li>
+              <li>Are reference images being used as inspiration or as an exact design requirement?</li>
+            </ul>
+          </div>
+          <div>
+            <h3 className="text-lg font-serif text-white mb-1">About Materials</h3>
+            <ul className="list-disc pl-5 space-y-1">
+              <li>Which flowers and materials will be used?</li>
+              <li>Are alternatives available if specific materials are unavailable?</li>
+              <li>How will fresh floral arrangements be maintained?</li>
+            </ul>
+          </div>
+          <div>
+            <h3 className="text-lg font-serif text-white mb-1">About Execution</h3>
+            <ul className="list-disc pl-5 space-y-1">
+              <li>When will the setup begin?</li>
+              <li>How much time is required for installation?</li>
+              <li>Who will supervise the work at the venue?</li>
+              <li>When will the final inspection take place?</li>
+            </ul>
+          </div>
+          <div>
+            <h3 className="text-lg font-serif text-white mb-1">About Coordination</h3>
+            <ul className="list-disc pl-5 space-y-1">
+              <li>Who will coordinate with venue management?</li>
+              <li>How will lighting and stage requirements be handled?</li>
+              <li>What happens if the venue or event schedule changes?</li>
+            </ul>
+          </div>
+        </div>
+        <p>A written design brief with reference images and confirmed requirements can reduce misunderstandings during execution.</p>
+
+        <h2 className="text-2xl font-serif text-[#D4AF37] mt-8 mb-4">What Common Wedding Decor Planning Mistakes Should You Avoid?</h2>
+        <p>Even a well-designed concept can create problems if practical details are ignored:</p>
+        <ul className="list-disc pl-5 space-y-2 text-[#F5F5F0]/80">
+          <li><strong className="text-white">Choosing a design without checking the venue:</strong> Always review the actual venue dimensions and restrictions before approving large structures.</li>
+          <li><strong className="text-white">Mixing too many design styles:</strong> Using unrelated colours, materials and decorative concepts can make the overall setup look inconsistent.</li>
+          <li><strong className="text-white">Ignoring lighting requirements:</strong> A decorative structure may look different under actual venue lighting. Discuss the lighting plan before final approval.</li>
+          <li><strong className="text-white">Not confirming the floral selection:</strong> Confirm the preferred flowers and discuss alternatives in advance.</li>
+          <li><strong className="text-white">Forgetting guest movement:</strong> Decorative structures should not block entrances, exits, seating areas or important pathways.</li>
+          <li><strong className="text-white">Making frequent last-minute changes:</strong> Major design changes close to the event can affect materials, installation and coordination. Finalize important decisions early.</li>
+          <li><strong className="text-white">Not discussing setup responsibilities:</strong> Confirm who is responsible for each installation activity and who will approve the completed arrangement.</li>
+        </ul>
+
+        <h2 className="text-2xl font-serif text-[#D4AF37] mt-8 mb-4">How Do Professional Decor Teams Turn Ideas Into a Complete Setup?</h2>
+        <p>A decor concept needs to move through several stages before it becomes a finished venue arrangement. An organized process generally includes:</p>
+        <ol className="list-decimal pl-5 space-y-1 text-[#F5F5F0]/80">
+          <li>Understanding the family's requirements.</li>
+          <li>Reviewing the venue and available space.</li>
+          <li>Preparing the design concept.</li>
+          <li>Confirming flowers, materials and structures.</li>
+          <li>Planning lighting and installation requirements.</li>
+          <li>Coordinating the setup schedule.</li>
+          <li>Reviewing the completed arrangement before the event begins.</li>
+        </ol>
+        <p>Experienced <strong className="text-white">Wedding decorators in Bangalore</strong> can help families evaluate their ideas against the practical requirements of the venue and celebration. Explore our <a href="/#services" className="text-[#D4AF37] no-underline hover:text-white transition-colors">wedding decor and event services</a> and read about our <a href="/blog/end-to-end-wedding-management-in-bengaluru-stress-free-family-celebrations" className="text-[#D4AF37] no-underline hover:text-white transition-colors">end-to-end wedding management in Bengaluru</a>.</p>
+
+        <h2 className="text-2xl font-serif text-[#D4AF37] mt-8 mb-4">Wedding Decor Finalization Checklist</h2>
+        <p>Before approving the complete design, review these points with the event team:</p>
+        <ul className="list-disc pl-5 space-y-1 text-[#F5F5F0]/80">
+          <li>Confirm the overall decor theme.</li>
+          <li>Share and review reference images.</li>
+          <li>Identify the main decorative areas.</li>
+          <li>Confirm venue dimensions and restrictions.</li>
+          <li>Finalize stage design and measurements.</li>
+          <li>Select flowers and decorative materials.</li>
+          <li>Discuss lighting requirements.</li>
+          <li>Plan decor for each wedding function.</li>
+          <li>Confirm installation time and responsibilities.</li>
+          <li>Approve the final design brief.</li>
+          <li>Schedule a final venue inspection.</li>
+        </ul>
+
+        <h2 className="text-2xl font-serif text-[#D4AF37] mt-8 mb-4">Frequently Asked Questions About Wedding Decor Planning</h2>
+        <div className="space-y-4">
+          <div>
+            <h3 className="text-lg font-serif text-white">1. When should wedding decor planning begin?</h3>
+            <p className="text-[#F5F5F0]/80">It is helpful to begin once the wedding venue and major function requirements are known. This gives the family and design team time to discuss the concept and confirm practical details.</p>
+          </div>
+          <div>
+            <h3 className="text-lg font-serif text-white">2. How do you choose a wedding decor theme?</h3>
+            <p className="text-[#F5F5F0]/80">Start with the type of celebration, family preferences and venue appearance. Select a consistent visual direction before choosing individual decorative elements.</p>
+          </div>
+          <div>
+            <h3 className="text-lg font-serif text-white">3. Should every wedding function have the same decor?</h3>
+            <p className="text-[#F5F5F0]/80">Not necessarily. Each function can have its own style while retaining a few common colours or design elements to create visual consistency.</p>
+          </div>
+          <div>
+            <h3 className="text-lg font-serif text-white">4. How important is the venue visit before finalizing decor?</h3>
+            <p className="text-[#F5F5F0]/80">A venue visit helps confirm measurements, structural limitations, electrical access and guest movement. It reduces the risk of approving a design that cannot be installed as planned.</p>
+          </div>
+          <div>
+            <h3 className="text-lg font-serif text-white">5. Which flowers are commonly used in traditional South Indian wedding decor?</h3>
+            <p className="text-[#F5F5F0]/80">Jasmine and marigolds are familiar choices for traditional arrangements. Other flowers can be selected according to availability, family preferences and the overall design.</p>
+          </div>
+          <div>
+            <h3 className="text-lg font-serif text-white">6. Should stage lighting be planned separately from stage design?</h3>
+            <p className="text-[#F5F5F0]/80">The two should be discussed together. Stage structures can influence lighting positions, while lighting affects how the decorative elements appear.</p>
+          </div>
+          <div>
+            <h3 className="text-lg font-serif text-white">7. Can the same decor elements be used for multiple functions?</h3>
+            <p className="text-[#F5F5F0]/80">Some elements may be reused if the event schedule, venue layout and design requirements allow it. Confirm this with the execution team before finalizing the plan.</p>
+          </div>
+          <div>
+            <h3 className="text-lg font-serif text-white">8. What should be included in a wedding decor brief?</h3>
+            <p className="text-[#F5F5F0]/80">A useful brief includes the theme, reference images, venue details, stage requirements, flower preferences, lighting, function-wise arrangements and installation schedule.</p>
+          </div>
+          <div>
+            <h3 className="text-lg font-serif text-white">9. How can families avoid last-minute decor problems?</h3>
+            <p className="text-[#F5F5F0]/80">Confirm important design decisions in advance, maintain clear communication and share approved requirements with the people responsible for execution.</p>
+          </div>
+          <div>
+            <h3 className="text-lg font-serif text-white">10. Why should families discuss practical requirements along with the design?</h3>
+            <p className="text-[#F5F5F0]/80">A beautiful design must also fit the venue, allow comfortable guest movement and be possible to install within the available time. Practical planning helps make the final setup more reliable.</p>
+          </div>
+        </div>
+
+        <h2 className="text-2xl font-serif text-[#D4AF37] mt-8 mb-4">Conclusion</h2>
+        <p>Wedding decor is most effective when the design and practical arrangements are planned together. Understanding the venue, selecting suitable materials, coordinating lighting and preparing for each function can help create a consistent celebration experience.</p>
+        <p>Working with experienced <strong className="text-white">Wedding decorators in Bangalore</strong> can help families move from initial inspiration to a coordinated decor plan that reflects their preferences and suits the event space.</p>
+        <p><a href="/" className="text-[#D4AF37] no-underline hover:text-white transition-colors">Surya Event Management</a> brings together traditional floral details, stage structures and event styling as part of its wedding decor offerings. Browse our <a href="/#gallery" className="text-[#D4AF37] no-underline hover:text-white transition-colors">event gallery</a>, learn <a href="/blog/why-choose-surya-event-for-your-dream-wedding" className="text-[#D4AF37] no-underline hover:text-white transition-colors">why families choose Surya Event</a>, or visit our <a href="/#contact" className="text-[#D4AF37] no-underline hover:text-white transition-colors">contact section</a> to discuss your ideas and requirements.</p>
+      </article>
+    ),
+    category: "Decor & Styling",
+    date: "December 2, 2026",
+    readTime: "10 min read",
+    author: "Surya Event Team",
+    image: "https://images.pexels.com/photos/33417235/pexels-photo-33417235.jpeg?auto=compress&cs=tinysrgb&w=1200",
+    likes: 47
+  },
+  {
     id: "how-can-you-plan-a-comfortable-wedding-reception-seating-arrangement",
     title: "How Can You Plan a Comfortable Wedding Reception Seating Arrangement?",
     excerpt: "Discover practical wedding reception seating ideas, guest grouping tips, venue layout examples and planning steps for a comfortable and well-organized celebration.",
@@ -453,7 +908,7 @@ export const BLOG_POSTS: BlogPost[] = [
         <p>It also allows the team to estimate how much time different setup activities may require.</p>
 
         <h2 className="text-2xl font-serif text-[#D4AF37] mt-8 mb-4">2. What Materials Should Be Prepared Before the Setup Day?</h2>
-        <p>Decoration materials should be organized before reaching the venue. Floral elements, drapery, decorative structures and other required items should be checked against the approved design.</p>
+        <p>Decoration materials should be organized before reaching the venue. Floral elements, drapery, decorative structures and other required items should be checked against the approved design—learn <a href="/blog/what-should-families-discuss-before-finalizing-their-wedding-decor-design" className="text-[#D4AF37] no-underline hover:text-white transition-colors">what families should discuss before finalizing their wedding decor design</a>.</p>
         <p>Preparing materials in advance helps reduce unnecessary delays during installation. The team should also identify which elements require special handling or additional time to assemble.</p>
 
         <h2 className="text-2xl font-serif text-[#D4AF37] mt-8 mb-4">3. Which Decoration Work Should Be Completed First?</h2>
