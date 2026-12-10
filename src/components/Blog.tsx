@@ -401,7 +401,7 @@ export const BLOG_POSTS: BlogPost[] = [
       </article>
     ),
     category: "Behind The Scenes",
-    date: "December 10, 2026",
+    date: "December 9, 2026",
     readTime: "9 min read",
     author: "Surya Event Team",
     image: "https://images.pexels.com/photos/30311728/pexels-photo-30311728.jpeg?auto=compress&cs=tinysrgb&w=1200",
@@ -704,7 +704,7 @@ export const BLOG_POSTS: BlogPost[] = [
       </article>
     ),
     category: "Behind The Scenes",
-    date: "December 10, 2026",
+    date: "December 8, 2026",
     readTime: "8 min read",
     author: "Surya Event Team",
     image: "https://images.pexels.com/photos/18897125/pexels-photo-18897125.jpeg?auto=compress&cs=tinysrgb&w=1200",
@@ -988,7 +988,7 @@ export const BLOG_POSTS: BlogPost[] = [
       </article>
     ),
     category: "Behind The Scenes",
-    date: "December 10, 2026",
+    date: "December 7, 2026",
     readTime: "8 min read",
     author: "Surya Event Team",
     image: "https://images.pexels.com/photos/26056318/pexels-photo-26056318.jpeg?auto=compress&cs=tinysrgb&w=1200",
