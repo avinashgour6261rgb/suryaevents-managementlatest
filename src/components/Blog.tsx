@@ -28,9 +28,229 @@ export interface BlogPost {
   likes: number;
   instagramTag?: string;
   imageAlt?: string;
+  keywords?: string;
 }
 
 export const BLOG_POSTS: BlogPost[] = [
+  {
+    id: "beyond-music-and-dance-the-art-of-wedding-guest-entertainment",
+    title: "Beyond Music and Dance: The Art of Wedding Guest Entertainment",
+    excerpt: "Explore creative wedding guest entertainment ideas, interactive activities and celebration experiences that keep guests engaged throughout the event.",
+    fullContent: (
+      <article className="space-y-4">
+        <p>A memorable wedding is not defined only by its decoration, food or grand stage. The experiences guests have throughout the celebration also play an important role in making the occasion special.</p>
+        <p>Some guests enjoy music and dance, while others prefer conversations, interactive activities or quiet moments with family. A wedding that offers different experiences can make people of different age groups feel included.</p>
+        <p>Instead of depending entirely on a DJ or live performance, families can introduce thoughtful entertainment elements across different functions. These experiences should complement the wedding theme, fit the available space and allow guests to participate comfortably. For more performance inspiration, explore our guide on <a href="/blog/wedding-entertainment-ideas-that-make-every-celebration-more-memorable" className="text-[#D4AF37] no-underline hover:text-white transition-colors">wedding entertainment ideas that make every celebration more memorable</a>.</p>
+
+        <h2 className="text-2xl font-serif text-[#D4AF37] mt-8 mb-4">Entertainment Beyond the Dance Floor</h2>
+        <p>Traditional wedding entertainment often focuses on stage performances and music. While these remain popular, there are several other ways to make a celebration interesting. Here are some ideas worth considering:</p>
+        <div className="space-y-3 text-[#F5F5F0]/80">
+          <p><strong className="text-white">Live Music and Acoustic Performances:</strong> A live instrumental performance can create a welcoming atmosphere during guest arrival, dinner or quieter celebration moments. Instrumental music, classical performances or acoustic singing can suit different wedding themes.</p>
+          <p><strong className="text-white">Interactive Photo Experiences:</strong> A themed photo corner gives guests an opportunity to capture their own memories. It can include a decorative backdrop, personalised props or a simple photo station. See how to align photo zones with family portraits in <a href="/blog/how-to-organise-wedding-family-photos-without-missing-important-moments" className="text-[#D4AF37] no-underline hover:text-white transition-colors">how to organise wedding family photos without missing important moments</a>.</p>
+          <p><strong className="text-white">Live Art and Creative Corners:</strong> Live sketch artists and other creative activities can offer guests something different from regular stage entertainment. These experiences can also become memorable keepsakes.</p>
+          <p><strong className="text-white">Family Talent Performances:</strong> Encouraging relatives and friends to participate in dance, music or short performances can make the celebration feel more personal. Learn how to sequence acts seamlessly in <a href="/blog/how-can-you-plan-a-smooth-wedding-stage-programme-for-every-special-moment" className="text-[#D4AF37] no-underline hover:text-white transition-colors">planning a smooth wedding stage programme</a>.</p>
+          <p><strong className="text-white">Traditional Cultural Performances:</strong> Folk music, regional dance and cultural performances can add a meaningful connection to the family's traditions.</p>
+        </div>
+
+        <h2 className="text-2xl font-serif text-[#D4AF37] mt-8 mb-4">Choosing Entertainment According to Each Function</h2>
+        <p>Not every entertainment idea suits every wedding function. The experience should match the mood, timing and audience of the celebration:</p>
+        <div className="overflow-x-auto my-6">
+          <table className="w-full text-left border-collapse border border-[#D4AF37]/25 text-sm">
+            <thead>
+              <tr className="bg-[#D4AF37]/15 text-[#D4AF37]">
+                <th className="p-3 border border-[#D4AF37]/25 font-semibold">Wedding Function</th>
+                <th className="p-3 border border-[#D4AF37]/25 font-semibold">Entertainment Ideas</th>
+                <th className="p-3 border border-[#D4AF37]/25 font-semibold">Overall Experience</th>
+              </tr>
+            </thead>
+            <tbody className="text-[#F5F5F0]/85">
+              <tr>
+                <td className="p-3 border border-[#D4AF37]/20 font-medium text-white">Engagement</td>
+                <td className="p-3 border border-[#D4AF37]/20">Live acoustic music, couple quiz</td>
+                <td className="p-3 border border-[#D4AF37]/20">Relaxed and welcoming</td>
+              </tr>
+              <tr className="bg-white/[0.02]">
+                <td className="p-3 border border-[#D4AF37]/20 font-medium text-white">Mehendi</td>
+                <td className="p-3 border border-[#D4AF37]/20">Folk music, interactive photo corner</td>
+                <td className="p-3 border border-[#D4AF37]/20">Colourful and informal</td>
+              </tr>
+              <tr>
+                <td className="p-3 border border-[#D4AF37]/20 font-medium text-white">Sangeet</td>
+                <td className="p-3 border border-[#D4AF37]/20">Dance performances, DJ, family acts</td>
+                <td className="p-3 border border-[#D4AF37]/20">Energetic and lively</td>
+              </tr>
+              <tr className="bg-white/[0.02]">
+                <td className="p-3 border border-[#D4AF37]/20 font-medium text-white">Muhurtha</td>
+                <td className="p-3 border border-[#D4AF37]/20">Soft instrumental music where appropriate</td>
+                <td className="p-3 border border-[#D4AF37]/20">Traditional and peaceful</td>
+              </tr>
+              <tr>
+                <td className="p-3 border border-[#D4AF37]/20 font-medium text-white">Reception</td>
+                <td className="p-3 border border-[#D4AF37]/20">Live band, photo experiences</td>
+                <td className="p-3 border border-[#D4AF37]/20">Elegant and celebratory</td>
+              </tr>
+            </tbody>
+          </table>
+        </div>
+        <p>The entertainment schedule should also respect the ceremony requirements and the family's preferences. Read our guides on <a href="/blog/one-wedding-different-celebrations-giving-engagement-mehendi-and-sangeet-their-own-identity" className="text-[#D4AF37] no-underline hover:text-white transition-colors">giving Engagement, Mehendi and Sangeet their own identity</a>, <a href="/blog/how-to-plan-a-beautiful-mehendi-function-with-traditional-south-indian-decor" className="text-[#D4AF37] no-underline hover:text-white transition-colors">planning a beautiful Mehendi function</a>, and <a href="/blog/how-can-you-plan-a-south-indian-wedding-around-muhurtha-timings" className="text-[#D4AF37] no-underline hover:text-white transition-colors">planning around Muhurtha timings</a>.</p>
+
+        <h2 className="text-2xl font-serif text-[#D4AF37] mt-8 mb-4">Creating Experiences for Different Age Groups</h2>
+        <p>One of the biggest challenges in wedding entertainment is planning activities that suit different generations. Children, young adults, parents and elderly relatives may all enjoy different experiences. A balanced arrangement gives guests the freedom to participate according to their interests:</p>
+        <div className="grid grid-cols-1 md:grid-cols-3 gap-5 my-6">
+          <div className="rounded-xl border border-[#D4AF37]/25 bg-white/[0.03] p-5 space-y-2">
+            <h3 className="text-lg font-serif text-[#D4AF37] font-semibold">For Children</h3>
+            <ul className="list-disc pl-5 space-y-1 text-sm text-[#F5F5F0]/80">
+              <li>Simple activity corners.</li>
+              <li>Drawing and colouring stations.</li>
+              <li>Supervised games.</li>
+              <li>Small creative activities.</li>
+            </ul>
+          </div>
+          <div className="rounded-xl border border-[#D4AF37]/25 bg-white/[0.03] p-5 space-y-2">
+            <h3 className="text-lg font-serif text-[#D4AF37] font-semibold">For Young Guests</h3>
+            <ul className="list-disc pl-5 space-y-1 text-sm text-[#F5F5F0]/80">
+              <li>Interactive photo booths.</li>
+              <li>Music and dance activities.</li>
+              <li>Couple trivia games.</li>
+              <li>Social activity corners.</li>
+            </ul>
+          </div>
+          <div className="rounded-xl border border-[#D4AF37]/25 bg-white/[0.03] p-5 space-y-2">
+            <h3 className="text-lg font-serif text-[#D4AF37] font-semibold">For Older Family Members</h3>
+            <ul className="list-disc pl-5 space-y-1 text-sm text-[#F5F5F0]/80">
+              <li>Comfortable seating near performances.</li>
+              <li>Traditional music.</li>
+              <li>Cultural programmes.</li>
+              <li>Spaces for family conversations.</li>
+            </ul>
+          </div>
+        </div>
+        <p>The goal is not to make every guest participate in every activity. It is to create enough variety for everyone to enjoy the occasion. Ensure comfortable sightlines and seating for elders with our <a href="/blog/how-can-you-plan-a-comfortable-wedding-reception-seating-arrangement" className="text-[#D4AF37] no-underline hover:text-white transition-colors">wedding reception seating arrangement guide</a>.</p>
+
+        <h2 className="text-2xl font-serif text-[#D4AF37] mt-8 mb-4">Entertainment Planning: Experience vs Practical Requirements</h2>
+        <p>An attractive activity also needs practical planning. Before confirming any entertainment element, consider the following:</p>
+        <div className="overflow-x-auto my-6">
+          <table className="w-full text-left border-collapse border border-[#D4AF37]/25 text-sm">
+            <thead>
+              <tr className="bg-[#D4AF37]/15 text-[#D4AF37]">
+                <th className="p-3 border border-[#D4AF37]/25 font-semibold">Planning Factor</th>
+                <th className="p-3 border border-[#D4AF37]/25 font-semibold">Questions to Consider</th>
+              </tr>
+            </thead>
+            <tbody className="text-[#F5F5F0]/85">
+              <tr>
+                <td className="p-3 border border-[#D4AF37]/20 font-medium text-white">Space</td>
+                <td className="p-3 border border-[#D4AF37]/20">Is there enough room for the activity?</td>
+              </tr>
+              <tr className="bg-white/[0.02]">
+                <td className="p-3 border border-[#D4AF37]/20 font-medium text-white">Timing</td>
+                <td className="p-3 border border-[#D4AF37]/20">Will it overlap with important ceremonies?</td>
+              </tr>
+              <tr>
+                <td className="p-3 border border-[#D4AF37]/20 font-medium text-white">Audience</td>
+                <td className="p-3 border border-[#D4AF37]/20">Is the activity suitable for the expected guests?</td>
+              </tr>
+              <tr className="bg-white/[0.02]">
+                <td className="p-3 border border-[#D4AF37]/20 font-medium text-white">Equipment</td>
+                <td className="p-3 border border-[#D4AF37]/20">Does it require sound, lighting or technical support?</td>
+              </tr>
+              <tr>
+                <td className="p-3 border border-[#D4AF37]/20 font-medium text-white">Safety</td>
+                <td className="p-3 border border-[#D4AF37]/20">Can guests participate comfortably?</td>
+              </tr>
+              <tr className="bg-white/[0.02]">
+                <td className="p-3 border border-[#D4AF37]/20 font-medium text-white">Coordination</td>
+                <td className="p-3 border border-[#D4AF37]/20">Who will manage the activity during the event?</td>
+              </tr>
+              <tr>
+                <td className="p-3 border border-[#D4AF37]/20 font-medium text-white">Budget</td>
+                <td className="p-3 border border-[#D4AF37]/20">Does it fit within the approved event budget?</td>
+              </tr>
+            </tbody>
+          </table>
+        </div>
+        <p>An experienced <a href="/blog/how-can-the-right-wedding-planner-in-bangalore-make-your-celebration-easier" className="text-[#D4AF37] no-underline hover:text-white transition-colors">Wedding event planner</a> can help evaluate these requirements and coordinate entertainment with the venue, technical team and overall event schedule. Read our guides on <a href="/blog/how-to-plan-a-beautiful-wedding-within-your-budget" className="text-[#D4AF37] no-underline hover:text-white transition-colors">planning a wedding within your budget</a> and <a href="/blog/how-can-you-coordinate-different-wedding-vendors-for-a-smooth-celebration" className="text-[#D4AF37] no-underline hover:text-white transition-colors">coordinating different wedding vendors</a>.</p>
+
+        <h2 className="text-2xl font-serif text-[#D4AF37] mt-8 mb-4">The Guest Journey: From Arrival to Farewell</h2>
+        <p>Entertainment should not feel like a collection of disconnected activities. It can be planned as a journey that gives guests something to experience throughout the celebration:</p>
+        <div className="rounded-xl border border-[#D4AF37]/25 bg-white/[0.03] p-5 my-6 space-y-3">
+          <h3 className="text-lg font-serif text-[#D4AF37] font-semibold">A Sample Guest Experience</h3>
+          <ol className="list-decimal pl-5 space-y-2 text-sm text-[#F5F5F0]/80">
+            <li><strong className="text-white">Arrival:</strong> Welcome music, greeting area and a photo opportunity.</li>
+            <li><strong className="text-white">Before the ceremony:</strong> Comfortable seating and a suitable atmosphere for guests.</li>
+            <li><strong className="text-white">During celebrations:</strong> Cultural performances, family activities and interactive experiences.</li>
+            <li><strong className="text-white">Dining time:</strong> Relaxed background music and opportunities for conversations.</li>
+            <li><strong className="text-white">Farewell:</strong> A warm departure experience and final family photographs.</li>
+          </ol>
+        </div>
+        <p>This approach helps maintain a natural flow without making the event feel overcrowded with activities. Coordinate arrivals and dining seamlessly with our guides on <a href="/blog/how-can-you-plan-smooth-airport-and-railway-transfers-for-wedding-guests" className="text-[#D4AF37] no-underline hover:text-white transition-colors">smooth airport and railway transfers for wedding guests</a> and <a href="/blog/how-can-wedding-catering-be-coordinated-with-the-complete-event-setup" className="text-[#D4AF37] no-underline hover:text-white transition-colors">coordinating wedding catering with the complete event setup</a>.</p>
+
+        <h2 className="text-2xl font-serif text-[#D4AF37] mt-8 mb-4">When Entertainment Becomes Too Much</h2>
+        <p>More activities do not always create a better celebration. Too many performances or attractions can make the schedule difficult to follow. Some common issues include:</p>
+        <ul className="list-disc pl-5 space-y-1 text-[#F5F5F0]/80">
+          <li>Scheduling multiple performances without enough breaks.</li>
+          <li>Placing activities too close to the main ceremony.</li>
+          <li>Using sound systems that interfere with conversations.</li>
+          <li>Ignoring guest movement between different areas.</li>
+          <li>Choosing activities that do not match the wedding atmosphere.</li>
+        </ul>
+        <p>A good entertainment plan focuses on quality and suitability rather than quantity.</p>
+
+        <h2 className="text-2xl font-serif text-[#D4AF37] mt-8 mb-4">Bringing Entertainment and Event Design Together</h2>
+        <p>Entertainment also influences the way a wedding venue is organised. A live music performance may require a dedicated stage, while an interactive activity may need a separate corner. Lighting, seating, sound arrangements and guest movement should be considered together—explore <a href="/blog/beyond-the-wedding-stage-making-every-space-count-at-a-south-indian-wedding" className="text-[#D4AF37] no-underline hover:text-white transition-colors">making every space count at a South Indian wedding</a> and <a href="/blog/how-stage-architecture-and-lighting-shape-a-grand-south-indian-wedding-reception" className="text-[#D4AF37] no-underline hover:text-white transition-colors">how stage architecture and lighting shape a grand reception</a>.</p>
+        <p><a href="/" className="text-[#D4AF37] no-underline hover:text-white transition-colors">Surya Event</a> works with <a href="/#services" className="text-[#D4AF37] no-underline hover:text-white transition-colors">wedding-related arrangements</a> such as stage styling, floral decoration and celebration spaces. Families can discuss their preferred entertainment concepts alongside the overall event setup. A <strong className="text-white">Wedding event planner</strong> can help connect these elements so that the activities, venue design and function schedule work together—learn more in <a href="/blog/end-to-end-wedding-management-in-bengaluru-stress-free-family-celebrations" className="text-[#D4AF37] no-underline hover:text-white transition-colors">end-to-end wedding management in Bengaluru</a>.</p>
+
+        <h2 className="text-2xl font-serif text-[#D4AF37] mt-8 mb-4">Frequently Asked Questions</h2>
+        <div className="space-y-4">
+          <div>
+            <h3 className="text-lg font-serif text-white">1. What are some alternatives to DJ entertainment at weddings?</h3>
+            <p className="text-[#F5F5F0]/80">Live instrumental music, cultural performances, live art, photo experiences and family performances are some alternatives.</p>
+          </div>
+          <div>
+            <h3 className="text-lg font-serif text-white">2. Are interactive activities suitable for traditional weddings?</h3>
+            <p className="text-[#F5F5F0]/80">Yes. They can be arranged in separate areas or during suitable breaks without disturbing important rituals.</p>
+          </div>
+          <div>
+            <h3 className="text-lg font-serif text-white">3. Should every wedding function have entertainment?</h3>
+            <p className="text-[#F5F5F0]/80">Not necessarily. Entertainment should match the purpose and atmosphere of each function.</p>
+          </div>
+          <div>
+            <h3 className="text-lg font-serif text-white">4. How can children remain engaged during a wedding?</h3>
+            <p className="text-[#F5F5F0]/80">Age-appropriate activity corners, drawing stations and supervised games can provide enjoyable options.</p>
+          </div>
+          <div>
+            <h3 className="text-lg font-serif text-white">5. Can cultural performances be included in a modern wedding?</h3>
+            <p className="text-[#F5F5F0]/80">Yes. Traditional music and regional performances can complement contemporary decoration and event design.</p>
+          </div>
+          <div>
+            <h3 className="text-lg font-serif text-white">6. What should be considered before booking live performers?</h3>
+            <p className="text-[#F5F5F0]/80">Check availability, performance duration, space, technical requirements, budget and coordination arrangements.</p>
+          </div>
+          <div>
+            <h3 className="text-lg font-serif text-white">7. How can entertainment be planned without disturbing wedding ceremonies?</h3>
+            <p className="text-[#F5F5F0]/80">Keep performance schedules separate from important ritual timings and coordinate the programme with the family and priest.</p>
+          </div>
+          <div>
+            <h3 className="text-lg font-serif text-white">8. Who coordinates entertainment arrangements during the celebration?</h3>
+            <p className="text-[#F5F5F0]/80">An assigned event coordinator can communicate with performers, technical teams and venue staff to keep the schedule organised.</p>
+          </div>
+        </div>
+
+        <h2 className="text-2xl font-serif text-[#D4AF37] mt-8 mb-4">Conclusion</h2>
+        <p>Wedding entertainment is about creating moments that guests can enjoy and remember. From live music and cultural performances to interactive activities and family participation, the right experiences can give every function its own identity. The best celebrations do not need endless activities—they need thoughtful choices that suit the guests, venue and atmosphere.</p>
+        <p>With proper coordination, a <strong className="text-white">Wedding event planner</strong> can help bring entertainment ideas into the overall celebration while keeping the event comfortable and organised.</p>
+        <p>Planning a wedding celebration in Bangalore? Visit <a href="/" className="text-[#D4AF37] no-underline hover:text-white transition-colors">Surya Event</a>, explore our <a href="/#gallery" className="text-[#D4AF37] no-underline hover:text-white transition-colors">event gallery</a>, discover <a href="/blog/why-choose-surya-event-for-your-dream-wedding" className="text-[#D4AF37] no-underline hover:text-white transition-colors">why families choose Surya Event</a>, or visit our <a href="/#contact" className="text-[#D4AF37] no-underline hover:text-white transition-colors">contact section</a> to explore wedding arrangements, stage styling and event coordination for your special occasions.</p>
+      </article>
+    ),
+    category: "Wedding Trends",
+    date: "December 28, 2026",
+    readTime: "8 min read",
+    author: "Surya Event Team",
+    image: "/images/blog/wedding-guest-entertainment-moodboard.jpg",
+    imageAlt: "Beyond Music and Dance: The Art of Wedding Guest Entertainment moodboard by Surya Event Management",
+    keywords: "Wedding event planner, wedding guest entertainment, wedding entertainment ideas Bangalore, South Indian wedding entertainment, interactive wedding activities, live acoustic wedding music, Surya Event Management",
+    likes: 43
+  },
   {
     id: "how-to-organise-wedding-family-photos-without-missing-important-moments",
     title: "How to Organise Wedding Family Photos Without Missing Important Moments?",
@@ -4917,7 +5137,7 @@ export const BLOG_POSTS: BlogPost[] = [
 
         <h2 className="text-2xl font-serif text-[#D4AF37] mt-8 mb-4">Make Entertainment Part of the Experience</h2>
         <p>The best wedding entertainment feels like a natural part of the celebration rather than a collection of unrelated performances.</p>
-        <p>When the music, activities, timing and atmosphere work together, guests have more opportunities to connect and create memories.</p>
+        <p>When the music, activities, timing and atmosphere work together, guests have more opportunities to connect and create memories. For live acoustic sets, sketch artists, and multi-generational guest experiences, read our guide on <a href="/blog/beyond-music-and-dance-the-art-of-wedding-guest-entertainment" className="text-[#D4AF37] no-underline hover:text-white transition-colors">beyond music and dance: the art of wedding guest entertainment</a>.</p>
         <p>For ideas that bring the different parts of your celebration together, explore <a href="/#about" className="text-[#D4AF37] no-underline hover:text-white transition-colors">Surya Event</a> and its event planning services.</p>
 
         <h2 className="text-2xl font-serif text-[#D4AF37] mt-8 mb-4">Give Your Guests Something to Remember</h2>
