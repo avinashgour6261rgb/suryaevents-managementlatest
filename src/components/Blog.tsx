@@ -246,8 +246,8 @@ export const BLOG_POSTS: BlogPost[] = [
     date: "December 28, 2026",
     readTime: "8 min read",
     author: "Surya Event Team",
-    image: "https://images.pexels.com/photos/4552397/pexels-photo-4552397.jpeg",
-    imageAlt: "Beyond Music and Dance: The Art of Wedding Guest Entertainment by Surya Event Management",
+    image: "/images/blog/south-indian-wedding-chenda-melam-celebration.jpg",
+    imageAlt: "Traditional South Indian wedding Chenda Melam drummers and joyful guests celebrating under an outdoor canopy",
     keywords: "Wedding event planner, wedding guest entertainment, wedding entertainment ideas Bangalore, South Indian wedding entertainment, interactive wedding activities, live acoustic wedding music, Surya Event Management",
     likes: 43
   },
