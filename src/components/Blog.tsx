@@ -40,7 +40,7 @@ export const BLOG_POSTS: BlogPost[] = [
       <article className="space-y-4">
         <p>A memorable wedding is not defined only by its decoration, food or grand stage. The experiences guests have throughout the celebration also play an important role in making the occasion special.</p>
         <p>Some guests enjoy music and dance, while others prefer conversations, interactive activities or quiet moments with family. A wedding that offers different experiences can make people of different age groups feel included.</p>
-        <p>Instead of depending entirely on a DJ or live performance, families can introduce thoughtful entertainment elements across different functions. These experiences should complement the wedding theme, fit the available space and allow guests to participate comfortably. For more performance inspiration, explore our guide on <a href="/blog/wedding-entertainment-ideas-that-make-every-celebration-more-memorable" className="text-[#D4AF37] no-underline hover:text-white transition-colors">wedding entertainment ideas that make every celebration more memorable</a>.</p>
+        <p>Instead of depending entirely on a DJ or live performance, families can work with a <strong className="text-white">Wedding event planner</strong> to introduce thoughtful entertainment elements across different functions. These experiences should complement the wedding theme, fit the available space and allow guests to participate comfortably. For more performance inspiration, explore our guide on <a href="/blog/wedding-entertainment-ideas-that-make-every-celebration-more-memorable" className="text-[#D4AF37] no-underline hover:text-white transition-colors">wedding entertainment ideas that make every celebration more memorable</a>.</p>
 
         <h2 className="text-2xl font-serif text-[#D4AF37] mt-8 mb-4">Entertainment Beyond the Dance Floor</h2>
         <p>Traditional wedding entertainment often focuses on stage performances and music. While these remain popular, there are several other ways to make a celebration interesting. Here are some ideas worth considering:</p>
@@ -92,7 +92,7 @@ export const BLOG_POSTS: BlogPost[] = [
             </tbody>
           </table>
         </div>
-        <p>The entertainment schedule should also respect the ceremony requirements and the family's preferences. Read our guides on <a href="/blog/one-wedding-different-celebrations-giving-engagement-mehendi-and-sangeet-their-own-identity" className="text-[#D4AF37] no-underline hover:text-white transition-colors">giving Engagement, Mehendi and Sangeet their own identity</a>, <a href="/blog/how-to-plan-a-beautiful-mehendi-function-with-traditional-south-indian-decor" className="text-[#D4AF37] no-underline hover:text-white transition-colors">planning a beautiful Mehendi function</a>, and <a href="/blog/how-can-you-plan-a-south-indian-wedding-around-muhurtha-timings" className="text-[#D4AF37] no-underline hover:text-white transition-colors">planning around Muhurtha timings</a>.</p>
+        <p>The entertainment schedule should also respect the ceremony requirements and the family's preferences—something a <strong className="text-white">Wedding event planner</strong> carefully balances across every function. Read our guides on <a href="/blog/one-wedding-different-celebrations-giving-engagement-mehendi-and-sangeet-their-own-identity" className="text-[#D4AF37] no-underline hover:text-white transition-colors">giving Engagement, Mehendi and Sangeet their own identity</a>, <a href="/blog/how-to-plan-a-beautiful-mehendi-function-with-traditional-south-indian-decor" className="text-[#D4AF37] no-underline hover:text-white transition-colors">planning a beautiful Mehendi function</a>, and <a href="/blog/how-can-you-plan-a-south-indian-wedding-around-muhurtha-timings" className="text-[#D4AF37] no-underline hover:text-white transition-colors">planning around Muhurtha timings</a>.</p>
 
         <h2 className="text-2xl font-serif text-[#D4AF37] mt-8 mb-4">Creating Experiences for Different Age Groups</h2>
         <p>One of the biggest challenges in wedding entertainment is planning activities that suit different generations. Children, young adults, parents and elderly relatives may all enjoy different experiences. A balanced arrangement gives guests the freedom to participate according to their interests:</p>
@@ -194,7 +194,7 @@ export const BLOG_POSTS: BlogPost[] = [
           <li>Ignoring guest movement between different areas.</li>
           <li>Choosing activities that do not match the wedding atmosphere.</li>
         </ul>
-        <p>A good entertainment plan focuses on quality and suitability rather than quantity.</p>
+        <p>A good entertainment plan focuses on quality and suitability rather than quantity, and a <strong className="text-white">Wedding event planner</strong> ensures each activity fits naturally into the celebration.</p>
 
         <h2 className="text-2xl font-serif text-[#D4AF37] mt-8 mb-4">Bringing Entertainment and Event Design Together</h2>
         <p>Entertainment also influences the way a wedding venue is organised. A live music performance may require a dedicated stage, while an interactive activity may need a separate corner. Lighting, seating, sound arrangements and guest movement should be considered together—explore <a href="/blog/beyond-the-wedding-stage-making-every-space-count-at-a-south-indian-wedding" className="text-[#D4AF37] no-underline hover:text-white transition-colors">making every space count at a South Indian wedding</a> and <a href="/blog/how-stage-architecture-and-lighting-shape-a-grand-south-indian-wedding-reception" className="text-[#D4AF37] no-underline hover:text-white transition-colors">how stage architecture and lighting shape a grand reception</a>.</p>
@@ -246,8 +246,8 @@ export const BLOG_POSTS: BlogPost[] = [
     date: "December 28, 2026",
     readTime: "8 min read",
     author: "Surya Event Team",
-    image: "/images/blog/wedding-guest-entertainment-moodboard.jpg",
-    imageAlt: "Beyond Music and Dance: The Art of Wedding Guest Entertainment moodboard by Surya Event Management",
+    image: "https://images.pexels.com/photos/4552397/pexels-photo-4552397.jpeg",
+    imageAlt: "Beyond Music and Dance: The Art of Wedding Guest Entertainment by Surya Event Management",
     keywords: "Wedding event planner, wedding guest entertainment, wedding entertainment ideas Bangalore, South Indian wedding entertainment, interactive wedding activities, live acoustic wedding music, Surya Event Management",
     likes: 43
   },
