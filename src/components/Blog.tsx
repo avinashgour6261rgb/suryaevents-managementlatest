@@ -33,6 +33,263 @@ export interface BlogPost {
 
 export const BLOG_POSTS: BlogPost[] = [
   {
+    id: "why-does-wedding-lighting-matter-more-than-just-decoration",
+    title: "Why Does Wedding Lighting Matter More Than Just Decoration?",
+    excerpt: "Discover how wedding lighting influences stage design, floral decoration, guest comfort and the overall atmosphere of South Indian wedding celebrations.",
+    fullContent: (
+      <article className="space-y-4">
+        <p>A wedding venue can have beautiful flowers, elegant furniture and an impressive stage, but the overall atmosphere can still feel incomplete without suitable lighting.</p>
+        <p>Lighting does much more than brighten a venue. It highlights important decorative elements, creates different moods for different functions and helps guests enjoy the celebration comfortably. It also influences how the stage, entrance and other event spaces appear in photographs.</p>
+        <p>For South Indian weddings, lighting needs to complement both traditional elements and contemporary designs. Working with experienced <strong className="text-white">Wedding decorators in Bangalore</strong> helps families balance warm illumination, decorative lights and functional lighting so every celebration space feels inviting.</p>
+
+        <h2 className="text-2xl font-serif text-[#D4AF37] mt-8 mb-4">Lighting Is More Than Brightness</h2>
+        <p>Different areas of a wedding venue have different lighting requirements. A Muhurtha mandapam may need soft and balanced illumination, while a reception stage may benefit from a more dramatic lighting arrangement. Skilled <strong className="text-white">Wedding decorators in Bangalore</strong> design each zone—from the ceremony mandap to guest walkways—with its own dedicated lighting plan.</p>
+        <p>Here are some important areas where lighting makes a difference:</p>
+        <div className="space-y-3 text-[#F5F5F0]/80">
+          <p><strong className="text-white">Stage Lighting:</strong> The wedding stage is one of the main visual attractions. Proper lighting highlights floral arrangements, backdrops, seating and other decorative details. Explore how structure and illumination work together in <a href="/blog/how-stage-architecture-and-lighting-shape-a-grand-south-indian-wedding-reception" className="text-[#D4AF37] no-underline hover:text-white transition-colors">how stage architecture and lighting shape a grand South Indian wedding reception</a>.</p>
+          <p><strong className="text-white">Entrance Lighting:</strong> The entrance creates the first impression for arriving guests. Warm lights combined with floral arrangements or traditional decorative elements can create a welcoming atmosphere—see our <a href="/blog/traditional-south-indian-wedding-entrance-decoration-with-flowers-and-banana-saplings" className="text-[#D4AF37] no-underline hover:text-white transition-colors">traditional South Indian wedding entrance decoration ideas</a>.</p>
+          <p><strong className="text-white">Dining Area Lighting:</strong> Dining spaces should have sufficient visibility so that guests can enjoy their meals comfortably. Lighting should be practical rather than unnecessarily decorative.</p>
+          <p><strong className="text-white">Pathway Lighting:</strong> Walkways, steps and outdoor pathways should remain clearly visible, especially during evening functions.</p>
+        </div>
+
+        <h2 className="text-2xl font-serif text-[#D4AF37] mt-8 mb-4">Which Lighting Styles Suit Different Wedding Functions?</h2>
+        <p>Every wedding function has its own atmosphere. Instead of using the same lighting arrangement everywhere, families can select styles that complement each celebration:</p>
+        <div className="overflow-x-auto my-6">
+          <table className="w-full text-left border-collapse border border-[#D4AF37]/25 text-sm">
+            <thead>
+              <tr className="bg-[#D4AF37]/15 text-[#D4AF37]">
+                <th className="p-3 border border-[#D4AF37]/25 font-semibold">Wedding Function</th>
+                <th className="p-3 border border-[#D4AF37]/25 font-semibold">Suitable Lighting Style</th>
+                <th className="p-3 border border-[#D4AF37]/25 font-semibold">Overall Look</th>
+              </tr>
+            </thead>
+            <tbody className="text-[#F5F5F0]/85">
+              <tr>
+                <td className="p-3 border border-[#D4AF37]/20 font-medium text-white">Engagement</td>
+                <td className="p-3 border border-[#D4AF37]/20">Warm decorative lighting</td>
+                <td className="p-3 border border-[#D4AF37]/20">Elegant and welcoming</td>
+              </tr>
+              <tr className="bg-white/[0.02]">
+                <td className="p-3 border border-[#D4AF37]/20 font-medium text-white">Mehendi</td>
+                <td className="p-3 border border-[#D4AF37]/20">Colourful accent lighting</td>
+                <td className="p-3 border border-[#D4AF37]/20">Bright and cheerful</td>
+              </tr>
+              <tr>
+                <td className="p-3 border border-[#D4AF37]/20 font-medium text-white">Sangeet</td>
+                <td className="p-3 border border-[#D4AF37]/20">Dynamic stage and performance lighting</td>
+                <td className="p-3 border border-[#D4AF37]/20">Energetic</td>
+              </tr>
+              <tr className="bg-white/[0.02]">
+                <td className="p-3 border border-[#D4AF37]/20 font-medium text-white">Muhurtha</td>
+                <td className="p-3 border border-[#D4AF37]/20">Soft warm illumination</td>
+                <td className="p-3 border border-[#D4AF37]/20">Traditional and peaceful</td>
+              </tr>
+              <tr>
+                <td className="p-3 border border-[#D4AF37]/20 font-medium text-white">Reception</td>
+                <td className="p-3 border border-[#D4AF37]/20">Layered stage and ambient lighting</td>
+                <td className="p-3 border border-[#D4AF37]/20">Grand and contemporary</td>
+              </tr>
+            </tbody>
+          </table>
+        </div>
+        <p>The final selection should depend on the venue, decoration concept and family's preferences. Read our guide on <a href="/blog/one-wedding-different-celebrations-giving-engagement-mehendi-and-sangeet-their-own-identity" className="text-[#D4AF37] no-underline hover:text-white transition-colors">giving Engagement, Mehendi and Sangeet their own identity</a>.</p>
+
+        <h2 className="text-2xl font-serif text-[#D4AF37] mt-8 mb-4">Traditional South Indian Lighting Elements</h2>
+        <p>Traditional wedding decoration often includes elements that look beautiful when highlighted with suitable lighting. Some arrangements worth considering include:</p>
+        <ul className="list-disc pl-5 space-y-1 text-[#F5F5F0]/80">
+          <li>Brass lamps placed around the ceremony area.</li>
+          <li>Warm illumination around floral mandapam structures.</li>
+          <li>Soft lighting on silk drapes and traditional backdrops.</li>
+          <li>Highlighting jasmine and marigold arrangements.</li>
+          <li>Decorative lighting around the entrance.</li>
+          <li>Balanced illumination around traditional seating arrangements.</li>
+        </ul>
+        <p>Lighting should enhance these elements without taking attention away from the ceremony itself. Discover more floral and mandap styling ideas in <a href="/blog/wedding-decor-ideas-to-transform-your-venue-into-a-dream-celebration" className="text-[#D4AF37] no-underline hover:text-white transition-colors">wedding décor ideas to transform your venue into a dream celebration</a>.</p>
+
+        <h2 className="text-2xl font-serif text-[#D4AF37] mt-8 mb-4">What Are the Most Common Wedding Lighting Options?</h2>
+        <p>Different lighting techniques can be used together to create a complete venue design:</p>
+        <div className="overflow-x-auto my-6">
+          <table className="w-full text-left border-collapse border border-[#D4AF37]/25 text-sm">
+            <thead>
+              <tr className="bg-[#D4AF37]/15 text-[#D4AF37]">
+                <th className="p-3 border border-[#D4AF37]/25 font-semibold">Lighting Type</th>
+                <th className="p-3 border border-[#D4AF37]/25 font-semibold">Common Use</th>
+                <th className="p-3 border border-[#D4AF37]/25 font-semibold">Planning Consideration</th>
+              </tr>
+            </thead>
+            <tbody className="text-[#F5F5F0]/85">
+              <tr>
+                <td className="p-3 border border-[#D4AF37]/20 font-medium text-white">LED uplighting</td>
+                <td className="p-3 border border-[#D4AF37]/20">Walls and decorative backgrounds</td>
+                <td className="p-3 border border-[#D4AF37]/20">Select suitable colours</td>
+              </tr>
+              <tr className="bg-white/[0.02]">
+                <td className="p-3 border border-[#D4AF37]/20 font-medium text-white">Spotlights</td>
+                <td className="p-3 border border-[#D4AF37]/20">Stage and focal areas</td>
+                <td className="p-3 border border-[#D4AF37]/20">Avoid uncomfortable glare</td>
+              </tr>
+              <tr>
+                <td className="p-3 border border-[#D4AF37]/20 font-medium text-white">String lights</td>
+                <td className="p-3 border border-[#D4AF37]/20">Outdoor and entrance areas</td>
+                <td className="p-3 border border-[#D4AF37]/20">Check installation points</td>
+              </tr>
+              <tr className="bg-white/[0.02]">
+                <td className="p-3 border border-[#D4AF37]/20 font-medium text-white">Chandeliers</td>
+                <td className="p-3 border border-[#D4AF37]/20">Reception and indoor spaces</td>
+                <td className="p-3 border border-[#D4AF37]/20">Consider ceiling height</td>
+              </tr>
+              <tr>
+                <td className="p-3 border border-[#D4AF37]/20 font-medium text-white">Stage wash lights</td>
+                <td className="p-3 border border-[#D4AF37]/20">Performance and stage areas</td>
+                <td className="p-3 border border-[#D4AF37]/20">Maintain balanced illumination</td>
+              </tr>
+              <tr className="bg-white/[0.02]">
+                <td className="p-3 border border-[#D4AF37]/20 font-medium text-white">Decorative lamps</td>
+                <td className="p-3 border border-[#D4AF37]/20">Traditional settings</td>
+                <td className="p-3 border border-[#D4AF37]/20">Place them safely</td>
+              </tr>
+              <tr>
+                <td className="p-3 border border-[#D4AF37]/20 font-medium text-white">Pathway lights</td>
+                <td className="p-3 border border-[#D4AF37]/20">Outdoor walkways</td>
+                <td className="p-3 border border-[#D4AF37]/20">Ensure clear visibility</td>
+              </tr>
+            </tbody>
+          </table>
+        </div>
+        <p>The objective is not to use every type of lighting. A suitable combination can create a more balanced result.</p>
+
+        <h2 className="text-2xl font-serif text-[#D4AF37] mt-8 mb-4">Can Lighting Change the Appearance of Wedding Photographs?</h2>
+        <p>Yes. Lighting affects how colours, faces, flowers and stage elements appear in photographs. For example, excessively bright lighting can make some decorative details difficult to capture, while insufficient illumination may affect the clarity of photographs.</p>
+        <p>A few practical points can help:</p>
+        <ul className="list-disc pl-5 space-y-1 text-[#F5F5F0]/80">
+          <li>Keep stage lighting balanced across the main seating area.</li>
+          <li>Avoid strong direct lights pointing towards guests.</li>
+          <li>Check how floral colours appear under the selected lighting.</li>
+          <li>Coordinate lighting positions with the photography team.</li>
+          <li>Test important lighting arrangements before guests arrive.</li>
+        </ul>
+        <p>A lighting rehearsal can help identify issues before the actual function begins. Learn more about aligning technical teams with portraits in <a href="/blog/behind-a-smooth-wedding-reception-coordinating-stage-moments-lighting-and-event-teams" className="text-[#D4AF37] no-underline hover:text-white transition-colors">coordinating reception stage moments, lighting and event teams</a>.</p>
+
+        <h2 className="text-2xl font-serif text-[#D4AF37] mt-8 mb-4">Common Lighting Mistakes That Can Affect the Event</h2>
+        <p>Even an attractive lighting concept can create problems if practical requirements are overlooked. Consulting <strong className="text-white">Wedding decorators in Bangalore</strong> early in the planning process helps prevent these common pitfalls before installation begins:</p>
+        <div className="overflow-x-auto my-6">
+          <table className="w-full text-left border-collapse border border-[#D4AF37]/25 text-sm">
+            <thead>
+              <tr className="bg-[#D4AF37]/15 text-[#D4AF37]">
+                <th className="p-3 border border-[#D4AF37]/25 font-semibold">Common Mistake</th>
+                <th className="p-3 border border-[#D4AF37]/25 font-semibold">Better Approach</th>
+              </tr>
+            </thead>
+            <tbody className="text-[#F5F5F0]/85">
+              <tr>
+                <td className="p-3 border border-[#D4AF37]/20 font-medium text-white">Using excessive brightness</td>
+                <td className="p-3 border border-[#D4AF37]/20">Maintain comfortable illumination</td>
+              </tr>
+              <tr className="bg-white/[0.02]">
+                <td className="p-3 border border-[#D4AF37]/20 font-medium text-white">Selecting too many colours</td>
+                <td className="p-3 border border-[#D4AF37]/20">Follow a consistent lighting theme</td>
+              </tr>
+              <tr>
+                <td className="p-3 border border-[#D4AF37]/20 font-medium text-white">Ignoring guest pathways</td>
+                <td className="p-3 border border-[#D4AF37]/20">Provide sufficient functional lighting</td>
+              </tr>
+              <tr className="bg-white/[0.02]">
+                <td className="p-3 border border-[#D4AF37]/20 font-medium text-white">Poor stage light placement</td>
+                <td className="p-3 border border-[#D4AF37]/20">Test the arrangement before the event</td>
+              </tr>
+              <tr>
+                <td className="p-3 border border-[#D4AF37]/20 font-medium text-white">Not coordinating with photography</td>
+                <td className="p-3 border border-[#D4AF37]/20">Discuss lighting requirements in advance</td>
+              </tr>
+              <tr className="bg-white/[0.02]">
+                <td className="p-3 border border-[#D4AF37]/20 font-medium text-white">Leaving outdoor areas too dark</td>
+                <td className="p-3 border border-[#D4AF37]/20">Check all guest movement areas</td>
+              </tr>
+              <tr>
+                <td className="p-3 border border-[#D4AF37]/20 font-medium text-white">Overlooking power requirements</td>
+                <td className="p-3 border border-[#D4AF37]/20">Confirm electrical arrangements with the venue</td>
+              </tr>
+            </tbody>
+          </table>
+        </div>
+
+        <h2 className="text-2xl font-serif text-[#D4AF37] mt-8 mb-4">A Wedding Lighting Planning Checklist</h2>
+        <p>Before finalising the lighting setup, discuss these points with the venue and technical teams (especially during your <a href="/blog/why-a-wedding-venue-walkthrough-matters-before-decoration-and-event-setup" className="text-[#D4AF37] no-underline hover:text-white transition-colors">pre-event wedding venue walkthrough</a>):</p>
+        <div className="rounded-xl border border-[#D4AF37]/25 bg-white/[0.03] p-5 my-6">
+          <ul className="list-disc pl-5 space-y-2 text-sm text-[#F5F5F0]/80">
+            <li>Identify the main areas requiring lighting.</li>
+            <li>Select a suitable lighting style for each function.</li>
+            <li>Confirm stage and entrance lighting positions.</li>
+            <li>Check the available electrical arrangements.</li>
+            <li>Coordinate with the photography team.</li>
+            <li>Test decorative and functional lights.</li>
+            <li>Check outdoor pathways and guest areas.</li>
+            <li>Confirm who will manage lighting during the event.</li>
+          </ul>
+        </div>
+        <p>This simple checklist helps keep the arrangements organised.</p>
+
+        <h2 className="text-2xl font-serif text-[#D4AF37] mt-8 mb-4">Why Should Lighting Be Planned Along With Decoration?</h2>
+        <p>Lighting and decoration should not be treated as two completely separate activities. Their placement, colours and visual effects influence each other. For example, a floral backdrop may need carefully positioned lights to highlight its design, while a reception stage with layered structures may require different illumination points to make the entire arrangement visible.</p>
+        <p>Experienced <a href="/#services" className="text-[#D4AF37] no-underline hover:text-white transition-colors">Wedding decorators in Bangalore</a> can coordinate decorative elements with the lighting concept so that the stage, entrance and other spaces maintain a consistent appearance. See what else to align upfront in <a href="/blog/what-should-families-discuss-before-finalizing-their-wedding-decor-design" className="text-[#D4AF37] no-underline hover:text-white transition-colors">what families should discuss before finalizing their wedding decor design</a>.</p>
+
+        <h2 className="text-2xl font-serif text-[#D4AF37] mt-8 mb-4">Creating a Balanced Lighting Experience With Surya Event</h2>
+        <p>A beautiful wedding setup requires attention to both appearance and practicality. Stage structures, flowers, draping and lighting should work together rather than compete for attention.</p>
+        <p>As trusted <strong className="text-white">Wedding decorators in Bangalore</strong>, <a href="/" className="text-[#D4AF37] no-underline hover:text-white transition-colors">Surya Event</a> works with wedding-related arrangements such as traditional Muhurtha mandapam styling, reception stages, floral decoration and event spaces. Families can discuss their preferred visual theme and lighting requirements while planning the overall celebration—and explore real setups in our <a href="/#gallery" className="text-[#D4AF37] no-underline hover:text-white transition-colors">event gallery</a>.</p>
+        <p>The focus should always remain on creating an atmosphere that suits the ceremony and makes guests feel comfortable.</p>
+
+        <h2 className="text-2xl font-serif text-[#D4AF37] mt-8 mb-4">Frequently Asked Questions</h2>
+        <div className="space-y-4">
+          <div>
+            <h3 className="text-lg font-serif text-white">1. Why is lighting important in wedding decoration?</h3>
+            <p className="text-[#F5F5F0]/80">Lighting highlights decorative elements, improves visibility and helps create the desired atmosphere for each function.</p>
+          </div>
+          <div>
+            <h3 className="text-lg font-serif text-white">2. Which lighting is suitable for a traditional South Indian wedding?</h3>
+            <p className="text-[#F5F5F0]/80">Warm lighting, decorative lamps and balanced illumination around floral mandapam arrangements can complement traditional wedding settings.</p>
+          </div>
+          <div>
+            <h3 className="text-lg font-serif text-white">3. Should every wedding function have different lighting?</h3>
+            <p className="text-[#F5F5F0]/80">Not necessarily, but adjusting the lighting according to each function can help create a more suitable atmosphere.</p>
+          </div>
+          <div>
+            <h3 className="text-lg font-serif text-white">4. Can lighting affect wedding photography?</h3>
+            <p className="text-[#F5F5F0]/80">Yes. Brightness, colour and light placement can influence how the stage, people and decoration appear in photographs.</p>
+          </div>
+          <div>
+            <h3 className="text-lg font-serif text-white">5. Is outdoor wedding lighting different from indoor lighting?</h3>
+            <p className="text-[#F5F5F0]/80">Outdoor arrangements need additional attention to pathways, weather conditions, installation points and the available power supply.</p>
+          </div>
+          <div>
+            <h3 className="text-lg font-serif text-white">6. When should the lighting setup be tested?</h3>
+            <p className="text-[#F5F5F0]/80">It should be tested after installation and before guests arrive, allowing time to correct any issues.</p>
+          </div>
+          <div>
+            <h3 className="text-lg font-serif text-white">7. Can traditional and contemporary lighting styles be combined?</h3>
+            <p className="text-[#F5F5F0]/80">Yes. Traditional decorative elements can be paired with contemporary lighting techniques when the overall design remains balanced.</p>
+          </div>
+          <div>
+            <h3 className="text-lg font-serif text-white">8. Who should coordinate lighting with the wedding decoration?</h3>
+            <p className="text-[#F5F5F0]/80">The decoration and technical teams should coordinate their work, with the event coordinator helping align everything with the venue and function schedule.</p>
+          </div>
+        </div>
+
+        <h2 className="text-2xl font-serif text-[#D4AF37] mt-8 mb-4">Conclusion</h2>
+        <p>Wedding lighting is an important part of creating the right atmosphere. From traditional brass lamps and floral mandapams to contemporary reception stages, suitable illumination can bring every decorative element together.</p>
+        <p>The best lighting arrangement is not necessarily the most complicated one. It is the arrangement that highlights the venue, supports the celebration and keeps guests comfortable. With thoughtful planning, <strong className="text-white">Wedding decorators in Bangalore</strong> can help create a wedding setup where decoration and lighting complement each other beautifully.</p>
+        <p>Planning your wedding decoration? Visit <a href="/" className="text-[#D4AF37] no-underline hover:text-white transition-colors">Surya Event</a> or head to our <a href="/#contact" className="text-[#D4AF37] no-underline hover:text-white transition-colors">contact section</a> to discuss your preferred wedding theme, stage styling and celebration arrangements.</p>
+      </article>
+    ),
+    category: "Decor & Styling",
+    date: "December 29, 2026",
+    readTime: "8 min read",
+    author: "Surya Event Team",
+    image: "/images/blog/south-indian-wedding-lighting-mandapam.jpg",
+    imageAlt: "Traditional South Indian wedding mandapam and stage illuminated with warm architectural lighting, brass lamps, jasmine and marigold floral decor",
+    keywords: "Wedding decorators in Bangalore, South Indian wedding lighting, wedding stage lighting Bangalore, Muhurtha mandapam lighting, brass lamps wedding decor, reception lighting design, Surya Event Management",
+    likes: 38
+  },
+  {
     id: "beyond-music-and-dance-the-art-of-wedding-guest-entertainment",
     title: "Beyond Music and Dance: The Art of Wedding Guest Entertainment",
     excerpt: "Explore creative wedding guest entertainment ideas, interactive activities and celebration experiences that keep guests engaged throughout the event.",
@@ -4680,7 +4937,7 @@ export const BLOG_POSTS: BlogPost[] = [
 
         <h2 className="text-2xl font-serif text-[#D4AF37] mt-8 mb-4">Conclusion</h2>
         <p>A successful South Indian wedding reception stage brings architecture, floral styling and lighting together in a way that suits the venue and the celebration. Every element should contribute to the overall appearance without compromising guest comfort or practical requirements.</p>
-        <p>With careful attention to proportions, lighting and visual consistency, families can create a reception setting that feels distinctive and well coordinated. For practical insights on running stage activities and coordinating vendors during the evening, read our guide on <a href="/blog/behind-a-smooth-wedding-reception-coordinating-stage-moments-lighting-and-event-teams" className="text-[#D4AF37] no-underline hover:text-white transition-colors">behind-the-scenes reception coordination</a>, or learn more about our hands-on philosophy in <a href="/blog/why-choose-surya-event-for-your-dream-wedding" className="text-[#D4AF37] no-underline hover:text-white transition-colors">Why Choose Surya Event for Your Dream Wedding?</a>.</p>
+        <p>With careful attention to proportions, lighting and visual consistency, families can create a reception setting that feels distinctive and well coordinated. For a deeper look at how illumination shapes every wedding space, read <a href="/blog/why-does-wedding-lighting-matter-more-than-just-decoration" className="text-[#D4AF37] no-underline hover:text-white transition-colors">why wedding lighting matters more than just decoration</a>. For practical insights on running stage activities and coordinating vendors during the evening, read our guide on <a href="/blog/behind-a-smooth-wedding-reception-coordinating-stage-moments-lighting-and-event-teams" className="text-[#D4AF37] no-underline hover:text-white transition-colors">behind-the-scenes reception coordination</a>, or learn more about our hands-on philosophy in <a href="/blog/why-choose-surya-event-for-your-dream-wedding" className="text-[#D4AF37] no-underline hover:text-white transition-colors">Why Choose Surya Event for Your Dream Wedding?</a>.</p>
         <p>Surya Event Management provides grand reception structures and customized event styling for celebrations across Bengaluru and Karnataka. To discuss your reception requirements, visit the <a href="/#contact" className="text-[#D4AF37] no-underline hover:text-white transition-colors">Surya Event Management contact section</a>.</p>
         <p className="font-bold text-lg text-[#D4AF37] mt-6">Let Surya Event Management transform your reception stage with architectural grandeur and captivating ambient lighting.</p>
       </article>
